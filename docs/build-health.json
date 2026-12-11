@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-10T19:40:19.374Z",
+  "updatedAt": "2026-12-11T20:50:39.740Z",
   "apps": {
     "voice": {
       "failingSince": "2026-12-06T13:26:45.092Z",
-      "lastFailureAt": "2026-12-10T19:40:19.374Z",
+      "lastFailureAt": "2026-12-11T20:50:39.740Z",
       "lastError": "nenhum release de PaulWoitaschek/Voice tem assets que caiam em assetPattern=\"app-free-release.apk\". Assets vistos: voice-foss-release.apk, voice-release.apk",
       "published": {
         "versionName": "26.11.1",
