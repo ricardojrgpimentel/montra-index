@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:03:33.325Z",
+  "generatedAt": "2026-12-14T20:48:06.954Z",
   "generator": "montra-index build-index.mjs",
   "signingKeyId": "4009b8eb68228f4020e56ddfcfd5b625",
   "apps": [
@@ -38,7 +38,7 @@
       "addedAt": "2026-10-08",
       "icon": "icons/accrescent.png",
       "screenshots": [],
-      "downloadCount": 6253,
+      "downloadCount": 6988,
       "signingCertSha256": "06:7a:40:c4:19:3a:ad:51:ac:87:f9:dd:fd:eb:b1:5e:24:a1:85:0b:ab:fa:48:21:c2:8c:5c:25:c3:fd:c0:71",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -55,7 +55,7 @@
         "android.permission.WAKE_LOCK",
         "app.accrescent.client.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "0.30.0",
         "versionCode": 58,
@@ -80,7 +80,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:42.657Z"
+            "verifiedAt": "2026-12-14T20:46:15.813Z"
           }
         ]
       },
@@ -139,7 +139,7 @@
         "screenshots/afwall/1.webp",
         "screenshots/afwall/2.webp"
       ],
-      "downloadCount": 912,
+      "downloadCount": 1116,
       "signingCertSha256": "71:5e:26:c1:25:4e:70:f4:45:43:45:3a:f8:d6:af:9c:22:fe:ee:2c:f1:19:1d:e1:5e:6a:9f:2d:f7:e2:a2:48",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -158,7 +158,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "dev.ukanth.ufirewall.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "5.1.0",
         "versionCode": 20261123,
@@ -178,7 +178,7 @@
             "minSdk": 23,
             "targetSdk": 36,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:01:43.225Z"
+            "verifiedAt": "2026-12-14T20:46:16.160Z"
           }
         ]
       },
@@ -241,7 +241,7 @@
         "screenshots/app-manager/2.webp",
         "screenshots/app-manager/3.webp"
       ],
-      "downloadCount": 120013,
+      "downloadCount": 121458,
       "signingCertSha256": "32:0c:0c:0f:e8:ce:f8:73:f2:b5:54:cb:88:c8:37:f1:51:25:89:dc:ce:d5:0c:5b:25:c4:3c:04:59:67:60:ab",
       "permissions": [
         "android.permission.ACCESS_HIDDEN_PROFILES",
@@ -308,7 +308,7 @@
         "com.termux.permission.RUN_COMMAND",
         "io.github.muntashirakon.AppManager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "4.1.1",
         "versionCode": 451,
@@ -333,7 +333,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:43.983Z"
+            "verifiedAt": "2026-12-14T20:46:16.482Z"
           }
         ]
       },
@@ -375,13 +375,13 @@
       "addedAt": "2026-10-08",
       "icon": "icons/appverifier.png",
       "screenshots": [],
-      "downloadCount": 48571,
+      "downloadCount": 48636,
       "signingCertSha256": "3a:04:a8:0b:2a:88:33:4c:74:74:85:f0:b2:15:16:40:a3:8b:b3:d2:d7:3a:8e:ab:81:df:50:3e:0f:02:02:b2",
       "permissions": [
         "android.permission.QUERY_ALL_PACKAGES",
         "dev.soupslurpr.appverifier.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "13",
         "versionCode": 13,
@@ -406,7 +406,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:42.609Z"
+            "verifiedAt": "2026-12-14T20:46:15.752Z"
           }
         ]
       },
@@ -456,7 +456,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 114372,
+      "downloadCount": 25293,
       "signingCertSha256": "5b:a2:56:3e:0d:13:fa:e2:ab:a0:67:d1:c2:30:cd:1c:86:3a:93:00:5c:10:d6:48:ce:5b:33:17:92:aa:0a:f1",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
@@ -473,37 +473,37 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "org.azahar_emu.azahar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
-        "versionName": "2127.1-vanilla",
-        "versionCode": 34437200,
-        "tag": "2127.1",
-        "publishedAt": "2026-11-29T21:38:39Z",
-        "releaseUrl": "https://github.com/azahar-emu/azahar/releases/tag/2127.1",
-        "changelog": "Azahar 2127.1 is a minor release for the 2127 branch which primarily focuses on addressing performance and stability regressions.\r\nSee the changelog below for details.\r\n\r\n---\r\n\r\n> [!NOTE] \r\n> Azahar 2127.0 invalidates any existing generated shader cache.\r\n> Because of this, performance may temporarily be impared after updating from 2126.2 or earlier.\r\n> Performance will improve again after playing for a while.\r\n\r\n---\r\n\r\n# Azahar 2127.1 Changelog\r\n\r\n# All\r\n\r\n- Previous issues present when using the Anime4K texture filter with the Vulkan renderer have now been fixed, and because of this, Anime4K is now selectable again when using the Vulkan renderer. | @PabloMK7 #2893\r\n- Addressed a performance regression caused by broken surface recycling first introduced in 2126.1, which primarily resulted in reduced performance when using the OpenGL renderer. | @PabloMK7 #2889\r\n- Addressed a performance issue in the Vulkan renderer when Skip Duplicate Frames is enabled. | @PabloMK7 #2850\r\n- Fixed an issue where a couple of debug settings weren't being properly loaded from the settings file. | @Davey-Hughes #2846\r\n- Fixed an issue where DLC wouldn't work correctly if used with a ROM bundle which had been \"inserted\" into the emulated 3DS's game cartridge slot. | @PabloMK7 #2882\r\n\r\n# Desktop\r\n\r\n- Fixed an issue first seen in 2126.0 where several command line options wouldn't work correctly when provided in their long forms. | @Davey-Hughes #2798, @PabloMK7 #2887\r\n- Fixed an issue which could cause phantom inputs on the emulated touchscreen when certain hotkeys were used. | @DavidRGriswold #2909\r\n\r\n# Android\r\n\r\n- Fixed an issue where the initially generated touch overlay layout after a fresh install could be built with an incorrect screen area measurement, resulting in buttons sometimes being placed partially off-screen. | @OpenSauce04 #2878 \r\n- Fixed an app crash which could sometimes occur after putting Azahar in the background and then re-opening it. | @OpenSauce04 #2880\r\n- Fixed th",
+        "versionName": "2127.1.1-vanilla",
+        "versionCode": 34557234,
+        "tag": "2127.1.1",
+        "publishedAt": "2026-12-14T00:16:18Z",
+        "releaseUrl": "https://github.com/azahar-emu/azahar/releases/tag/2127.1.1",
+        "changelog": "Azahar 2127.1.1 is an unscheduled fix release for the 2127 branch. It addresses an issue with the Disable Right Eye Rendering feature which prevented it from working correctly, and makes further adjustments to the same feature to improve compatibility with games which would previously experience issues when it was enabled.\r\n\r\nUsers are advised to update as soon as is convenient. See the changelog below for details.\r\n\r\n---\r\n\r\n# Azahar 2127.1.1 Changelog\r\n\r\n# All\r\n\r\n- Fixed a regression first seen in version 2127.0 which prevented the Disable Right Eye Rendering option from functioning correctly. | @PabloMK7 #2994 \r\n  - Users who previously had this feature enabled may have noticed a loss of performance after updating to a version with the regression present. This fix should now improve performance levels to those seen in previous versions.\r\n- The Disable Right Eye Rendering feature has been completely rewritten, now featuring broader game compatibility due to improved stability. | @PabloMK7 #2994",
         "assets": [
           {
             "abi": "universal",
-            "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-android-vanilla-2127.1.apk",
-            "sha256": "237e005c31f547b85d2483aa35ad63b789a222c0fc211ec8c93f2cb1c9eda600",
-            "size": 51235759,
+            "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1.1/azahar-android-vanilla-2127.1.1.apk",
+            "sha256": "c344402fd9e512fd2100676cfc758198d9391b418f49020d7ba2c74e64d74c83",
+            "size": 51235435,
             "signingCertSha256": "5b:a2:56:3e:0d:13:fa:e2:ab:a0:67:d1:c2:30:cd:1c:86:3a:93:00:5c:10:d6:48:ce:5b:33:17:92:aa:0a:f1",
-            "versionCode": 34437200,
-            "versionName": "2127.1-vanilla",
+            "versionCode": 34557234,
+            "versionName": "2127.1.1-vanilla",
             "minSdk": 29,
             "targetSdk": 37,
             "nativeAbis": [
               "arm64-v8a",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:44.966Z"
+            "verifiedAt": "2026-12-14T20:46:18.547Z"
           }
         ]
       },
       "artifact": {
-        "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-android-vanilla-2127.1.apk",
-        "sha256": "237e005c31f547b85d2483aa35ad63b789a222c0fc211ec8c93f2cb1c9eda600",
-        "size": 51235759,
+        "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1.1/azahar-android-vanilla-2127.1.1.apk",
+        "sha256": "c344402fd9e512fd2100676cfc758198d9391b418f49020d7ba2c74e64d74c83",
+        "size": 51235435,
         "abi": "universal"
       }
     },
@@ -542,7 +542,7 @@
         "screenshots/breezy-weather/2.webp",
         "screenshots/breezy-weather/3.webp"
       ],
-      "downloadCount": 171062,
+      "downloadCount": 172213,
       "signingCertSha256": "29:d4:35:f7:0a:a9:ae:c3:c1:fa:ff:7f:7f:fa:6e:15:78:50:88:d8:7f:06:ec:fc:ab:9c:3c:c6:2d:c2:69:d8",
       "permissions": [
         "android.permission.ACCESS_BACKGROUND_LOCATION",
@@ -564,7 +564,7 @@
         "com.android.alarm.permission.SET_ALARM",
         "org.breezyweather.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "6.2.2",
         "versionCode": 60202,
@@ -586,7 +586,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:01:46.422Z"
+            "verifiedAt": "2026-12-14T20:46:19.430Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -601,7 +601,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:01:46.422Z"
+            "verifiedAt": "2026-12-14T20:46:19.430Z"
           }
         ]
       },
@@ -660,7 +660,7 @@
         "screenshots/canta/2.webp",
         "screenshots/canta/3.webp"
       ],
-      "downloadCount": 155024,
+      "downloadCount": 158850,
       "signingCertSha256": "0a:26:40:31:7c:43:27:21:88:c3:e1:31:94:c1:54:60:69:1f:12:c3:9e:a1:9b:ba:72:7d:d6:7f:b5:62:89:d4",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -671,7 +671,7 @@
         "io.github.samolego.canta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "4.1.0",
         "versionCode": 227,
@@ -696,7 +696,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:44.064Z"
+            "verifiedAt": "2026-12-14T20:46:17.024Z"
           }
         ]
       },
@@ -742,7 +742,7 @@
         "screenshots/capyreader/2.webp",
         "screenshots/capyreader/3.webp"
       ],
-      "downloadCount": 7410,
+      "downloadCount": 7567,
       "signingCertSha256": "67:43:73:75:a1:61:f4:20:21:9d:df:f1:f2:81:df:29:2c:cb:5f:05:7a:a0:ca:f5:65:68:a7:82:b2:81:64:65",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -755,7 +755,7 @@
         "android.permission.WAKE_LOCK",
         "com.capyreader.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "2026.11.1217",
         "versionCode": 1217,
@@ -780,7 +780,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:45.733Z"
+            "verifiedAt": "2026-12-14T20:46:18.290Z"
           }
         ]
       },
@@ -830,7 +830,7 @@
         "screenshots/catima/2.webp",
         "screenshots/catima/3.webp"
       ],
-      "downloadCount": 7836,
+      "downloadCount": 7953,
       "signingCertSha256": "d4:05:cd:69:ed:e4:c2:20:74:c3:28:fb:82:56:89:a8:4a:b3:fc:a4:b3:fd:f0:b6:cc:13:33:af:62:c6:7e:b3",
       "permissions": [
         "android.permission.BLUETOOTH",
@@ -844,7 +844,7 @@
         "android.permission.READ_EXTERNAL_STORAGE",
         "me.hackerchick.catima.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "2.46.1",
         "versionCode": 1010,
@@ -869,7 +869,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:45.942Z"
+            "verifiedAt": "2026-12-14T20:46:19.028Z"
           }
         ]
       },
@@ -913,7 +913,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 189372,
+      "downloadCount": 191120,
       "signingCertSha256": "63:3f:a4:1d:82:11:d6:d0:91:6a:81:9b:89:66:8c:6d:e9:2e:64:23:2d:a6:7f:9d:16:fd:81:c3:b7:e9:23:ff",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -962,7 +962,7 @@
         "org.cromite.cromite.TOS_ACKED",
         "org.cromite.cromite.permission.READ_WRITE_BOOKMARK_FOLDERS"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "153.0.8010.37",
         "versionCode": 801003702,
@@ -984,7 +984,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:01:53.936Z"
+            "verifiedAt": "2026-12-14T20:46:28.846Z"
           }
         ]
       },
@@ -1043,7 +1043,7 @@
         "screenshots/databackup/2.webp",
         "screenshots/databackup/3.webp"
       ],
-      "downloadCount": 65874,
+      "downloadCount": 66210,
       "signingCertSha256": "7f:b9:ec:20:77:05:a0:fb:b9:ca:61:25:3e:59:63:64:c7:27:62:86:8a:83:81:52:39:e7:ca:19:23:ac:b3:9f",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -1059,7 +1059,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "com.xayah.databackup.foss.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "2.0.12",
         "versionCode": 3501194,
@@ -1081,7 +1081,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:01:49.982Z"
+            "verifiedAt": "2026-12-14T20:46:22.907Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -1096,7 +1096,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:01:49.982Z"
+            "verifiedAt": "2026-12-14T20:46:22.907Z"
           },
           {
             "abi": "x86_64",
@@ -1111,7 +1111,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:49.982Z"
+            "verifiedAt": "2026-12-14T20:46:22.907Z"
           },
           {
             "abi": "x86",
@@ -1126,7 +1126,7 @@
             "nativeAbis": [
               "x86"
             ],
-            "verifiedAt": "2026-12-13T19:01:49.982Z"
+            "verifiedAt": "2026-12-14T20:46:22.907Z"
           }
         ]
       },
@@ -1182,7 +1182,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/devilutionx.webp",
       "screenshots": [],
-      "downloadCount": 19826,
+      "downloadCount": 19932,
       "signingCertSha256": "f9:44:67:3f:7a:19:4b:c1:7b:c6:90:cf:2f:b2:dc:3a:27:96:7b:b2:ad:d4:c5:7d:54:f3:90:96:ad:10:84:3d",
       "permissions": [
         "android.permission.INTERNET",
@@ -1190,7 +1190,7 @@
         "android.permission.VIBRATE",
         "android.permission.WRITE_EXTERNAL_STORAGE"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "1.5.5",
         "versionCode": 32,
@@ -1215,7 +1215,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:47.729Z"
+            "verifiedAt": "2026-12-14T20:46:20.996Z"
           }
         ]
       },
@@ -1260,7 +1260,7 @@
         "screenshots/droidify/2.webp",
         "screenshots/droidify/3.webp"
       ],
-      "downloadCount": 116064,
+      "downloadCount": 117165,
       "signingCertSha256": "ed:88:59:c5:5a:f3:11:16:26:58:b9:4a:f9:82:b9:f0:91:dc:d2:76:28:d4:de:34:86:d1:21:7e:bf:3c:99:35",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -1281,7 +1281,7 @@
         "com.looker.droidify.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "0.7.8",
         "versionCode": 780,
@@ -1306,7 +1306,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:49.563Z"
+            "verifiedAt": "2026-12-14T20:46:22.736Z"
           }
         ]
       },
@@ -1357,7 +1357,7 @@
         "screenshots/droiddeck/2.webp",
         "screenshots/droiddeck/3.webp"
       ],
-      "downloadCount": 70423,
+      "downloadCount": 97477,
       "signingCertSha256": "b2:41:ea:7d:77:82:2d:39:b8:9d:32:27:e0:6f:3e:cf:62:ad:ec:6c:bf:d3:8a:d0:61:96:78:79:91:b5:d3:f0",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -1398,7 +1398,7 @@
         "org.khronos.openxr.permission.OPENXR",
         "org.khronos.openxr.permission.OPENXR_SYSTEM"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "0.8.0085",
         "versionCode": 22,
@@ -1420,7 +1420,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:01:49.960Z"
+            "verifiedAt": "2026-12-14T20:46:23.139Z"
           }
         ]
       },
@@ -1471,7 +1471,7 @@
         "screenshots/ente/2.webp",
         "screenshots/ente/3.webp"
       ],
-      "downloadCount": 9434,
+      "downloadCount": 3033,
       "signingCertSha256": "35:ed:56:81:b7:0b:b3:bd:35:d9:0d:85:6a:f5:69:4c:50:4d:ef:46:aa:d8:3f:77:7b:1c:67:5c:f4:51:35:0b",
       "permissions": [
         "android.permission.ACCESS_MEDIA_LOCATION",
@@ -1497,37 +1497,37 @@
         "com.google.android.c2dm.permission.RECEIVE",
         "io.ente.photos.independent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
-        "versionName": "1.3.71",
-        "versionCode": 2371,
-        "tag": "photos-v1.3.71",
-        "publishedAt": "2026-11-30T05:56:44Z",
-        "releaseUrl": "https://github.com/ente/ente/releases/tag/photos-v1.3.71",
-        "changelog": "- **Review old photos, reclaim space.** Signed-in users can swipe through their gallery month by month and mark photos for deletion. Open **Old photos** from **Settings → Free up space** or jump straight in from What’s New.\n- **Revamped the Android photo picker.** Browse your gallery, search, and open albums when attaching photos or videos in another app. This works in Local Gallery too. Signed-in users can select Ente and device media together when the other app allows multiple attachments.\n- Added filename sorting for photos and videos in albums.\n- Added Indonesian and Swedish language support.\n- Improved trip memories with better trip names, fewer repeats, and day trips shown around their anniversaries.\n- Reduced loading when opening the photo editor and fixed Original cropping to preserve the photo’s proportions.\n- Fixed editing backed-up photos and videos when the original is no longer on the device.\n- Improved upload retries on unreliable connections and fixed backups pausing when the phone reports Wi-Fi and mobile data together.\n- Fixed manually added videos failing to upload when automatic video backup is off.\n- Fixed the upload button staying hidden after sync and the viewer toolbar failing to refresh after an upload.\n- Clarified the Backup mode prompt and renamed Faster uploads to Smart routing.\n- Made more photo actions available in the scrolling selection row and smoothed the transition to the expanded menu.\n- Made the swipe to open Settings smoother.\n- Improved Similar Images matching between new and older photos and kept near-identical shots together.\n- Fixed blank People covers after sign-in, face suggestions that failed to refresh after sync, and rejected faces reappearing in groups.\n- Fixed missing face thumbnails for some very high-resolution photos.\n- Fixed photos disappearing from the location view after narrowing and then widening its radius.\n- Fixed deleted device items holding up Local Gallery indexing on Android 12 and newer when Ente has ful",
+        "versionName": "1.3.72",
+        "versionCode": 2389,
+        "tag": "photos-v1.3.72",
+        "publishedAt": "2026-12-14T08:58:41Z",
+        "releaseUrl": "https://github.com/ente/ente/releases/tag/photos-v1.3.72",
+        "changelog": "- Redesigned the map: jump to a country or city, pull up the photos in view, and go to the nearest photos when there are none.\r\n- Added picture in picture for videos on Android.\r\n- Added picture in picture for videos on iOS.\r\n- Added post-quantum encryption to sharing and other flows.\r\n- Added \"Require approval\" for public album links, so the album owner and admins can review guest uploads before they appear in the album.\r\n- Improved upload review with automatic batch approval and a separate review of photos queued for rejection.\r\n- Redesigned the rows in Backup status to show each file's progress, failure or completion more clearly.\r\n- Redesigned What's new as a full-screen story with short demos of the main changes.\r\n- Simplified sign-up. Enter your email first, then set your password after you verify it.\r\n- Added a screen that shows your own photos while Ente gets them ready for the first time. The optional \"How did you hear about Ente?\" question moved here from sign-up.\r\n- See upload progress when contributing photos and videos to a shared album.\r\n- See download progress when attaching cloud videos from Ente’s Android photo picker.\r\n- Added help for subscription plans, billing, and discounts.\r\n- Redesigned the photo access screen shown when you continue without an account.\r\n- Made \"Free up device space\" much faster on Android 11+ and fixed it getting stuck on \"Loading...\" when deleting large batches.\r\n- Improved HEIC viewing for Android devices.\r\n- Large JPEG photos now open faster in the viewer.\r\n- Faster first import of large photo libraries, and faster handling of big changes to device albums. (@Wraient)\r\n- Speed up syncing changes to existing photos in large albums. (@Wraient)\r\n- Backing up large videos now uses much less memory, and running out of storage stops the upload with an error instead of leaving it stuck. (@Wraient)\r\n- Reduced local database lock stalls during sync for large photo libraries.\r\n- Photo selection actions now swipe a set at a time, and",
         "assets": [
           {
             "abi": "universal",
-            "url": "https://github.com/ente/ente/releases/download/photos-v1.3.71/ente-photos-v1.3.71.apk",
-            "sha256": "d2b34e064da210b55dab0baf5c31671005e3bb2b9e2d1c58b34791f4bde9c74b",
-            "size": 310315788,
+            "url": "https://github.com/ente/ente/releases/download/photos-v1.3.72/ente-photos-v1.3.72.apk",
+            "sha256": "cbf51cac788bb313249029ee9ed4bd282673cc2013c5dc83d94235ba57436696",
+            "size": 312535061,
             "signingCertSha256": "35:ed:56:81:b7:0b:b3:bd:35:d9:0d:85:6a:f5:69:4c:50:4d:ef:46:aa:d8:3f:77:7b:1c:67:5c:f4:51:35:0b",
-            "versionCode": 2371,
-            "versionName": "1.3.71",
+            "versionCode": 2389,
+            "versionName": "1.3.72",
             "minSdk": 26,
             "targetSdk": 36,
             "nativeAbis": [
               "arm64-v8a",
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:01:55.271Z"
+            "verifiedAt": "2026-12-14T20:46:28.374Z"
           }
         ]
       },
       "artifact": {
-        "url": "https://github.com/ente/ente/releases/download/photos-v1.3.71/ente-photos-v1.3.71.apk",
-        "sha256": "d2b34e064da210b55dab0baf5c31671005e3bb2b9e2d1c58b34791f4bde9c74b",
-        "size": 310315788,
+        "url": "https://github.com/ente/ente/releases/download/photos-v1.3.72/ente-photos-v1.3.72.apk",
+        "sha256": "cbf51cac788bb313249029ee9ed4bd282673cc2013c5dc83d94235ba57436696",
+        "size": 312535061,
         "abi": "universal"
       }
     },
@@ -1571,7 +1571,7 @@
         "screenshots/f-droid/2.webp",
         "screenshots/f-droid/3.webp"
       ],
-      "downloadCount": 77119,
+      "downloadCount": 77314,
       "signingCertSha256": "43:23:8d:51:2c:1e:5e:b2:d6:56:9f:4a:3a:fb:f5:52:34:18:b8:2e:0a:3e:d1:55:27:70:ab:b9:a9:c9:cc:ab",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -1601,7 +1601,7 @@
         "android.permission.WRITE_SETTINGS",
         "org.fdroid.fdroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "1.18.0",
         "versionCode": 1018050,
@@ -1621,7 +1621,7 @@
             "minSdk": 23,
             "targetSdk": 28,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:01:51.537Z"
+            "verifiedAt": "2026-12-14T20:46:25.004Z"
           }
         ]
       },
@@ -1671,7 +1671,7 @@
         "screenshots/fairemail/2.webp",
         "screenshots/fairemail/3.webp"
       ],
-      "downloadCount": 6589,
+      "downloadCount": 7988,
       "signingCertSha256": "e0:20:67:24:9f:5a:35:0e:0e:c7:03:fe:9d:f4:dd:68:2e:02:91:a0:9f:0c:2e:04:10:50:bb:e7:c0:64:f5:c9",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
@@ -1715,7 +1715,7 @@
         "me.everything.badger.permission.BADGE_COUNT_READ",
         "me.everything.badger.permission.BADGE_COUNT_WRITE"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "1.2344",
         "versionCode": 2344,
@@ -1740,7 +1740,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:53.545Z"
+            "verifiedAt": "2026-12-14T20:46:27.159Z"
           }
         ]
       },
@@ -1784,7 +1784,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/findroid.png",
       "screenshots": [],
-      "downloadCount": 5896,
+      "downloadCount": 6144,
       "signingCertSha256": "ec:c1:20:86:db:dd:b5:fa:a3:e1:b6:50:d1:61:fb:62:3f:5f:24:18:89:92:c1:17:33:39:cd:5a:8b:2f:86:89",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
@@ -1797,7 +1797,7 @@
         "android.permission.WAKE_LOCK",
         "dev.jdtech.jellyfin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "1.2.1",
         "versionCode": 35,
@@ -1819,7 +1819,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:01:54.807Z"
+            "verifiedAt": "2026-12-14T20:46:28.482Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -1834,7 +1834,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:01:54.807Z"
+            "verifiedAt": "2026-12-14T20:46:28.482Z"
           }
         ]
       },
@@ -1881,14 +1881,14 @@
         "screenshots/flashdim/2.webp",
         "screenshots/flashdim/3.webp"
       ],
-      "downloadCount": 5115,
+      "downloadCount": 5160,
       "signingCertSha256": "ea:78:69:1c:ba:41:86:00:a4:56:32:89:b1:33:f9:d0:0d:3d:0c:24:a5:f5:4c:5c:59:ee:1c:95:2b:b0:e1:1d",
       "permissions": [
         "android.permission.FLASHLIGHT",
         "android.permission.VIBRATE",
         "com.cyb3rko.flashdim.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "2.5.3",
         "versionCode": 35,
@@ -1908,7 +1908,7 @@
             "minSdk": 33,
             "targetSdk": 37,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:01:54.762Z"
+            "verifiedAt": "2026-12-14T20:46:28.463Z"
           }
         ]
       },
@@ -1951,7 +1951,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 114765,
+      "downloadCount": 115672,
       "signingCertSha256": "07:74:79:4c:54:c7:e4:63:00:47:54:e2:ca:ba:43:2a:20:57:d9:17:e6:4c:5e:24:46:06:06:a7:47:1b:13:95",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -1965,7 +1965,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "com.flycast.emulator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.943Z",
       "release": {
         "versionName": "v2.7-1-g44e4c7b50",
         "versionCode": 3302,
@@ -1990,7 +1990,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:56.018Z"
+            "verifiedAt": "2026-12-14T20:46:30.673Z"
           }
         ]
       },
@@ -2033,14 +2033,14 @@
       "addedAt": "2026-10-07",
       "icon": "icons/forgetmenot.png",
       "screenshots": [],
-      "downloadCount": 1939,
+      "downloadCount": 1943,
       "signingCertSha256": "b8:06:29:ec:64:03:c7:99:ac:39:dc:d1:7d:c2:79:12:63:85:c5:81:c3:45:3b:9a:95:12:78:3f:e2:f5:dc:11",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
         "android.permission.VIBRATE",
         "android.permission.WAKE_LOCK"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.9.0",
         "versionCode": 18,
@@ -2060,7 +2060,7 @@
             "minSdk": 21,
             "targetSdk": 30,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:01:56.414Z"
+            "verifiedAt": "2026-12-14T20:46:30.528Z"
           }
         ]
       },
@@ -2104,7 +2104,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/greenstash.png",
       "screenshots": [],
-      "downloadCount": 2016,
+      "downloadCount": 2028,
       "signingCertSha256": "5d:fe:06:da:0f:e3:b0:81:3f:3f:3d:c5:30:56:99:c2:db:b9:df:db:ab:13:49:da:7c:41:c5:9d:2f:cf:31:9c",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -2116,7 +2116,7 @@
         "android.permission.WAKE_LOCK",
         "com.starry.greenstash.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "4.4.0",
         "versionCode": 440,
@@ -2141,7 +2141,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:56.248Z"
+            "verifiedAt": "2026-12-14T20:46:30.252Z"
           }
         ]
       },
@@ -2185,7 +2185,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/gymmane.png",
       "screenshots": [],
-      "downloadCount": 1262,
+      "downloadCount": 2083,
       "signingCertSha256": "3b:c3:a9:b2:f6:50:ca:20:8c:6c:84:d5:2c:1a:9c:bd:6e:67:82:e6:90:fa:2e:8f:30:64:80:a4:c9:ca:a0:95",
       "permissions": [
         "android.permission.BLUETOOTH",
@@ -2222,7 +2222,7 @@
         "android.permission.health.WRITE_NUTRITION",
         "com.gymmane.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.8.0",
         "versionCode": 193,
@@ -2244,7 +2244,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:00.876Z"
+            "verifiedAt": "2026-12-14T20:46:33.606Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -2259,7 +2259,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:00.876Z"
+            "verifiedAt": "2026-12-14T20:46:33.606Z"
           },
           {
             "abi": "x86_64",
@@ -2274,7 +2274,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:00.876Z"
+            "verifiedAt": "2026-12-14T20:46:33.606Z"
           }
         ]
       },
@@ -2341,7 +2341,7 @@
         "screenshots/hail/2.webp",
         "screenshots/hail/3.webp"
       ],
-      "downloadCount": 114184,
+      "downloadCount": 115353,
       "signingCertSha256": "17:c2:46:3c:1e:00:2b:99:cb:50:2c:dc:da:06:7e:83:52:c6:30:ff:c4:d7:af:3f:d4:42:92:6e:54:dd:3e:78",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -2365,7 +2365,7 @@
         "com.rosan.dhizuku.permission.API",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.11.0",
         "versionCode": 35,
@@ -2390,7 +2390,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:57.494Z"
+            "verifiedAt": "2026-12-14T20:46:31.215Z"
           }
         ]
       },
@@ -2432,7 +2432,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 266,
+      "downloadCount": 299,
       "signingCertSha256": "fb:12:db:f6:d0:69:25:12:ed:70:18:15:06:37:a1:93:2e:ab:09:d6:7d:bf:99:00:45:70:96:a5:52:f8:8e:c6",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
@@ -2446,7 +2446,7 @@
         "android.permission.WAKE_LOCK",
         "com.simon.harmonichackernews.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "3.2.13",
         "versionCode": 95,
@@ -2471,7 +2471,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:57.573Z"
+            "verifiedAt": "2026-12-14T20:46:31.947Z"
           }
         ]
       },
@@ -2519,7 +2519,7 @@
         "screenshots/imagetoolbox/2.webp",
         "screenshots/imagetoolbox/3.webp"
       ],
-      "downloadCount": 23319,
+      "downloadCount": 23507,
       "signingCertSha256": "20:d7:68:9d:e0:87:4f:00:01:5e:a3:e3:1f:a0:67:c1:5c:03:45:7d:36:2d:41:d5:e7:93:db:3a:86:4f:a5:34",
       "permissions": [
         "android.permission.ACCESS_MEDIA_LOCATION",
@@ -2538,7 +2538,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "ru.tech.imageresizershrinker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "4.2.0-foss",
         "versionCode": 267,
@@ -2560,7 +2560,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:03.768Z"
+            "verifiedAt": "2026-12-14T20:46:36.766Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -2575,7 +2575,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:03.768Z"
+            "verifiedAt": "2026-12-14T20:46:36.766Z"
           }
         ]
       },
@@ -2615,7 +2615,7 @@
         "screenshots/innertune/4.webp",
         "screenshots/innertune/5.webp"
       ],
-      "downloadCount": 318562,
+      "downloadCount": 318725,
       "signingCertSha256": "5d:55:f9:08:6e:95:43:ee:4d:9e:5f:50:bd:60:59:5e:d4:e9:ac:84:2d:e3:34:fd:e9:00:f3:c6:16:e3:2a:f2",
       "permissions": [
         "android.permission.ACCESS_ADSERVICES_AD_ID",
@@ -2632,7 +2632,7 @@
         "com.google.android.gms.permission.AD_ID",
         "com.zionhuang.music.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.5.10",
         "versionCode": 26,
@@ -2654,7 +2654,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:02.795Z"
+            "verifiedAt": "2026-12-14T20:46:35.540Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -2669,7 +2669,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:02.795Z"
+            "verifiedAt": "2026-12-14T20:46:35.540Z"
           },
           {
             "abi": "x86_64",
@@ -2684,7 +2684,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:02.795Z"
+            "verifiedAt": "2026-12-14T20:46:35.540Z"
           },
           {
             "abi": "x86",
@@ -2699,7 +2699,7 @@
             "nativeAbis": [
               "x86"
             ],
-            "verifiedAt": "2026-12-13T19:02:02.795Z"
+            "verifiedAt": "2026-12-14T20:46:35.540Z"
           }
         ]
       },
@@ -2758,7 +2758,7 @@
         "screenshots/install-with-options/2.webp",
         "screenshots/install-with-options/3.webp"
       ],
-      "downloadCount": 358325,
+      "downloadCount": 360213,
       "signingCertSha256": "e6:56:5e:92:74:0a:44:d5:55:0a:03:dc:34:f1:b2:a7:36:f8:b1:3f:60:a2:a5:f2:9f:1f:b9:36:4b:6f:c5:6e",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -2768,7 +2768,7 @@
         "dev.zwander.installwithoptions.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.9.2",
         "versionCode": 27,
@@ -2793,7 +2793,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:01:59.021Z"
+            "verifiedAt": "2026-12-14T20:46:33.288Z"
           }
         ]
       },
@@ -2840,7 +2840,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/jellyfin.png",
       "screenshots": [],
-      "downloadCount": 30658,
+      "downloadCount": 30977,
       "signingCertSha256": "d8:81:79:6e:d2:a6:7f:f6:ef:9f:67:68:28:72:3c:6b:1f:a1:8e:09:38:89:62:cb:a4:ab:c4:a5:94:a6:91:31",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -2856,7 +2856,7 @@
         "android.permission.WAKE_LOCK",
         "org.jellyfin.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.7.3",
         "versionCode": 2070399,
@@ -2881,7 +2881,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:01.272Z"
+            "verifiedAt": "2026-12-14T20:46:35.324Z"
           }
         ]
       },
@@ -2928,7 +2928,7 @@
         "screenshots/jerboa/1.webp",
         "screenshots/jerboa/2.webp"
       ],
-      "downloadCount": 4018,
+      "downloadCount": 4026,
       "signingCertSha256": "ea:71:95:cf:ce:63:8a:e6:b1:a8:00:2d:dc:0d:48:63:36:60:95:ea:5b:8d:95:c1:cd:5e:25:db:0f:e2:e7:c3",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -2941,7 +2941,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "com.jerboa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.0.88-fdroid",
         "versionCode": 88,
@@ -2966,7 +2966,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:02.395Z"
+            "verifiedAt": "2026-12-14T20:46:35.256Z"
           }
         ]
       },
@@ -3013,7 +3013,7 @@
         "screenshots/keepassdx/2.webp",
         "screenshots/keepassdx/3.webp"
       ],
-      "downloadCount": 3185,
+      "downloadCount": 7232,
       "signingCertSha256": "7d:55:b8:af:21:03:81:aa:bf:96:0f:07:e1:7c:f7:85:7b:6d:2a:64:2c:a2:da:6b:f0:bd:f1:b2:00:36:2f:04",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
@@ -3026,7 +3026,7 @@
         "android.permission.VIBRATE",
         "com.kunzisoft.keepass.libre.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "4.6.2",
         "versionCode": 46200,
@@ -3051,7 +3051,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:03.429Z"
+            "verifiedAt": "2026-12-14T20:46:37.362Z"
           }
         ]
       },
@@ -3103,7 +3103,7 @@
         "screenshots/keymapper/2.webp",
         "screenshots/keymapper/3.webp"
       ],
-      "downloadCount": 13440,
+      "downloadCount": 13976,
       "signingCertSha256": "2f:41:a8:16:b8:d6:0a:a1:d7:cd:49:76:b4:45:2b:03:35:e5:83:d4:f4:ab:14:07:1f:30:31:77:85:0c:e4:60",
       "permissions": [
         "android.permission.ACCESS_FINE_LOCATION",
@@ -3140,7 +3140,7 @@
         "io.github.sds100.keymapper.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "4.7.2-foss",
         "versionCode": 298,
@@ -3165,7 +3165,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:03.903Z"
+            "verifiedAt": "2026-12-14T20:46:36.892Z"
           }
         ]
       },
@@ -3216,7 +3216,7 @@
         "screenshots/koreader/2.webp",
         "screenshots/koreader/3.webp"
       ],
-      "downloadCount": 153658,
+      "downloadCount": 154919,
       "signingCertSha256": "fd:49:2a:4f:e0:01:f1:70:58:b8:26:da:43:58:a1:dc:ea:c3:8d:26:68:6f:34:25:22:c5:a4:97:bc:d4:dc:cc",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -3229,7 +3229,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "android.permission.WRITE_SETTINGS"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "v2026.07.1",
         "versionCode": 119462,
@@ -3251,7 +3251,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:06.996Z"
+            "verifiedAt": "2026-12-14T20:46:39.684Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -3266,7 +3266,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:06.996Z"
+            "verifiedAt": "2026-12-14T20:46:39.684Z"
           }
         ]
       },
@@ -3312,7 +3312,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 44310,
+      "downloadCount": 44810,
       "signingCertSha256": "4f:a1:cb:59:ea:4d:8c:a8:55:53:15:eb:a2:15:20:5f:66:79:75:ba:89:85:bb:e7:36:90:4f:21:bf:eb:be:af",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -3329,7 +3329,7 @@
         "com.android.providers.tv.permission.WRITE_EPG_DATA",
         "com.swordfish.lemuroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.17.0",
         "versionCode": 252,
@@ -3354,7 +3354,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:04.537Z"
+            "verifiedAt": "2026-12-14T20:46:38.343Z"
           }
         ]
       },
@@ -3397,7 +3397,7 @@
       "addedAt": "2026-10-08",
       "icon": "icons/libchecker.png",
       "screenshots": [],
-      "downloadCount": 8696,
+      "downloadCount": 8910,
       "signingCertSha256": "b1:2e:1c:fb:fe:28:58:49:d6:74:00:18:02:2e:ec:22:09:fe:b2:8c:26:85:df:6f:4d:2f:97:db:de:3b:57:75",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
@@ -3407,7 +3407,7 @@
         "com.android.permission.GET_INSTALLED_APPS",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.5.5.1.2a0850a",
         "versionCode": 2955,
@@ -3427,7 +3427,7 @@
             "minSdk": 24,
             "targetSdk": 37,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:02:04.879Z"
+            "verifiedAt": "2026-12-14T20:46:38.418Z"
           }
         ]
       },
@@ -3474,7 +3474,7 @@
         "screenshots/libretube/2.webp",
         "screenshots/libretube/3.webp"
       ],
-      "downloadCount": 137602,
+      "downloadCount": 139097,
       "signingCertSha256": "72:0c:4f:ce:cf:73:8a:41:d0:33:b9:fb:e0:be:f9:7a:c2:32:03:0c:e9:3e:27:4d:2e:0a:e2:32:e4:4e:ea:ce",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -3487,7 +3487,7 @@
         "android.permission.WAKE_LOCK",
         "com.github.libretube.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "32.1",
         "versionCode": 72,
@@ -3507,7 +3507,7 @@
             "minSdk": 26,
             "targetSdk": 36,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:02:06.179Z"
+            "verifiedAt": "2026-12-14T20:46:39.019Z"
           }
         ]
       },
@@ -3555,14 +3555,14 @@
       "addedAt": "2026-10-07",
       "icon": "icons/luanti.png",
       "screenshots": [],
-      "downloadCount": 2782,
+      "downloadCount": 2990,
       "signingCertSha256": "53:23:d1:a1:b4:f6:8b:e9:76:39:ee:c6:67:ed:f7:e4:e1:74:1a:8c:f5:22:3d:17:92:da:5d:1f:1d:6e:41:a7",
       "permissions": [
         "android.permission.INTERNET",
         "android.permission.POST_NOTIFICATIONS",
         "net.minetest.minetest.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "5.18.1",
         "versionCode": 5180100,
@@ -3584,7 +3584,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:08.777Z"
+            "verifiedAt": "2026-12-14T20:46:42.402Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -3599,7 +3599,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:08.777Z"
+            "verifiedAt": "2026-12-14T20:46:42.402Z"
           },
           {
             "abi": "x86_64",
@@ -3614,7 +3614,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:08.777Z"
+            "verifiedAt": "2026-12-14T20:46:42.402Z"
           }
         ]
       },
@@ -3667,7 +3667,7 @@
         "screenshots/magisk/1.webp",
         "screenshots/magisk/2.webp"
       ],
-      "downloadCount": 1160627,
+      "downloadCount": 1184677,
       "signingCertSha256": "b4:cb:83:b4:da:d9:9f:99:7d:be:87:2f:01:3a:a1:6c:14:ee:c4:1d:16:70:21:f3:71:f7:e1:33:0f:27:3e:e6",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -3682,7 +3682,7 @@
         "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
         "android.permission.WRITE_EXTERNAL_STORAGE"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "31.1",
         "versionCode": 31100,
@@ -3707,7 +3707,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:06.431Z"
+            "verifiedAt": "2026-12-14T20:46:39.992Z"
           }
         ]
       },
@@ -3766,7 +3766,7 @@
         "screenshots/materialfiles/2.webp",
         "screenshots/materialfiles/3.webp"
       ],
-      "downloadCount": 86906,
+      "downloadCount": 87793,
       "signingCertSha256": "87:3b:9b:60:c7:7c:f7:f3:cd:5f:ae:66:d0:fe:11:2c:4a:86:97:3e:11:8e:e8:a2:9c:34:6c:4c:67:3c:97:f0",
       "permissions": [
         "android.permission.ACCESS_ADSERVICES_AD_ID",
@@ -3789,7 +3789,7 @@
         "me.zhanghai.android.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.7.5",
         "versionCode": 40,
@@ -3814,7 +3814,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:07.817Z"
+            "verifiedAt": "2026-12-14T20:46:40.654Z"
           }
         ]
       },
@@ -3859,7 +3859,7 @@
       "addedAt": "2026-10-08",
       "icon": "icons/metrolist.png",
       "screenshots": [],
-      "downloadCount": 15412,
+      "downloadCount": 16912,
       "signingCertSha256": "e3:2c:4f:2e:fd:7e:e9:54:8f:ae:e2:2e:45:a6:04:25:f7:72:8a:55:a6:10:fd:5e:8a:b9:36:4f:74:b7:bc:c9",
       "permissions": [
         "android.permission.ACCESS_FINE_LOCATION",
@@ -3888,7 +3888,7 @@
         "com.metrolist.music.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "14.1.0",
         "versionCode": 156,
@@ -3913,7 +3913,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:08.043Z"
+            "verifiedAt": "2026-12-14T20:46:41.277Z"
           }
         ]
       },
@@ -3966,7 +3966,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 13064,
+      "downloadCount": 13497,
       "signingCertSha256": "6a:a8:0f:df:4a:8c:c1:37:37:cf:b4:34:fc:0c:de:48:6f:09:cf:8f:cd:a2:1a:67:be:a5:ee:1c:a2:70:08:86",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -4045,7 +4045,7 @@
         "me.everything.badger.permission.BADGE_COUNT_READ",
         "me.everything.badger.permission.BADGE_COUNT_WRITE"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "8.37.3-2",
         "versionCode": 178602,
@@ -4069,7 +4069,7 @@
               "armeabi-v7a",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:11.404Z"
+            "verifiedAt": "2026-12-14T20:46:44.412Z"
           }
         ]
       },
@@ -4117,7 +4117,7 @@
         "screenshots/moonlight-android/1.webp",
         "screenshots/moonlight-android/2.webp"
       ],
-      "downloadCount": 118224,
+      "downloadCount": 120236,
       "signingCertSha256": "d6:ce:3a:4d:f1:50:60:fe:48:8f:e5:24:41:a5:49:de:e4:ba:19:9b:36:e2:cb:1e:d9:08:5c:ca:8b:fa:1a:ca",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -4130,7 +4130,7 @@
         "com.android.providers.tv.permission.READ_EPG_DATA",
         "com.android.providers.tv.permission.WRITE_EPG_DATA"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.315Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "12.2",
         "versionCode": 315,
@@ -4155,7 +4155,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:09.353Z"
+            "verifiedAt": "2026-12-14T20:46:42.517Z"
           }
         ]
       },
@@ -4198,7 +4198,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/mpv.png",
       "screenshots": [],
-      "downloadCount": 45567,
+      "downloadCount": 46284,
       "signingCertSha256": "fa:e7:f9:d0:23:85:cc:24:d9:6e:88:43:66:03:e2:3e:a6:ae:c7:64:9a:d1:25:0a:bb:b4:83:7d:aa:b8:2f:ff",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
@@ -4211,7 +4211,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "is.xyz.mpv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2026-09-17-release",
         "versionCode": 4048,
@@ -4233,7 +4233,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:14.406Z"
+            "verifiedAt": "2026-12-14T20:46:47.304Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -4248,7 +4248,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:14.406Z"
+            "verifiedAt": "2026-12-14T20:46:47.304Z"
           },
           {
             "abi": "x86_64",
@@ -4263,7 +4263,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:14.406Z"
+            "verifiedAt": "2026-12-14T20:46:47.304Z"
           }
         ]
       },
@@ -4318,7 +4318,7 @@
         "screenshots/myne/2.webp",
         "screenshots/myne/3.webp"
       ],
-      "downloadCount": 3573,
+      "downloadCount": 3593,
       "signingCertSha256": "5d:fe:06:da:0f:e3:b0:81:3f:3f:3d:c5:30:56:99:c2:db:b9:df:db:ab:13:49:da:7c:41:c5:9d:2f:cf:31:9c",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -4326,7 +4326,7 @@
         "android.permission.INTERNET",
         "com.starry.myne.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "5.1.0",
         "versionCode": 510,
@@ -4351,7 +4351,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:10.133Z"
+            "verifiedAt": "2026-12-14T20:46:43.932Z"
           }
         ]
       },
@@ -4400,7 +4400,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/nagram.png",
       "screenshots": [],
-      "downloadCount": 15084,
+      "downloadCount": 16156,
       "signingCertSha256": "88:a8:af:e3:cc:be:e0:80:c1:3b:73:83:2a:ab:8c:98:a9:f1:9d:1c:65:f3:bc:fd:50:b8:d0:1c:0b:c8:0e:9e",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -4472,7 +4472,7 @@
         "me.everything.badger.permission.BADGE_COUNT_WRITE",
         "xyz.nextalone.nagram.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "13.2.2",
         "versionCode": 1261,
@@ -4494,7 +4494,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:16.206Z"
+            "verifiedAt": "2026-12-14T20:46:49.085Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -4509,7 +4509,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:16.206Z"
+            "verifiedAt": "2026-12-14T20:46:49.085Z"
           }
         ]
       },
@@ -4562,7 +4562,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/nekogram.png",
       "screenshots": [],
-      "downloadCount": 3412,
+      "downloadCount": 3886,
       "signingCertSha256": "5c:e9:32:b9:70:19:9f:bd:a2:aa:e7:bf:21:e1:ad:9e:70:b0:80:9a:7b:1a:c9:4c:06:99:f5:d5:ad:a8:33:13",
       "permissions": [
         "android.permission.ACCESS_ADSERVICES_AD_ID",
@@ -4637,7 +4637,7 @@
         "me.everything.badger.permission.BADGE_COUNT_WRITE",
         "tw.nekomimi.nekogram.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "13.4.6",
         "versionCode": 74210,
@@ -4659,7 +4659,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:16.665Z"
+            "verifiedAt": "2026-12-14T20:46:49.966Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -4674,7 +4674,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:16.665Z"
+            "verifiedAt": "2026-12-14T20:46:49.966Z"
           }
         ]
       },
@@ -4732,7 +4732,7 @@
         "screenshots/neo-backup/2.webp",
         "screenshots/neo-backup/3.webp"
       ],
-      "downloadCount": 5027,
+      "downloadCount": 5256,
       "signingCertSha256": "c9:4f:10:24:3c:14:d5:7d:d6:9d:ed:e6:1c:23:4b:b5:e8:bb:07:04:d6:1b:45:da:fe:49:67:28:ac:32:f3:78",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
@@ -4762,7 +4762,7 @@
         "android.provider.Telephony.SMS_RECEIVED",
         "com.machiav3lli.backup.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "8.4.0-1",
         "versionCode": 8401,
@@ -4787,7 +4787,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:13.425Z"
+            "verifiedAt": "2026-12-14T20:46:46.370Z"
           }
         ]
       },
@@ -4837,7 +4837,7 @@
         "screenshots/neo-store/2.webp",
         "screenshots/neo-store/3.webp"
       ],
-      "downloadCount": 29470,
+      "downloadCount": 29929,
       "signingCertSha256": "c5:86:01:46:13:8b:77:99:bb:9d:06:17:c3:98:c1:e5:24:15:50:f5:58:25:2a:3f:97:b2:a5:1f:15:26:3e:f7",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -4863,7 +4863,7 @@
         "com.machiav3lli.fdroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.3.3",
         "versionCode": 1304,
@@ -4888,7 +4888,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:14.933Z"
+            "verifiedAt": "2026-12-14T20:46:47.917Z"
           }
         ]
       },
@@ -4940,7 +4940,7 @@
         "screenshots/newpipe/2.webp",
         "screenshots/newpipe/3.webp"
       ],
-      "downloadCount": 116822,
+      "downloadCount": 120003,
       "signingCertSha256": "cb:84:06:9b:d6:81:16:ba:fa:e5:ee:4e:e5:b0:8a:56:7a:a6:d8:98:40:4e:7c:b1:2f:9e:75:6d:f5:cf:5c:ab",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -4956,7 +4956,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "org.schabi.newpipe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.29.3",
         "versionCode": 1017,
@@ -4981,7 +4981,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:17.070Z"
+            "verifiedAt": "2026-12-14T20:46:49.953Z"
           }
         ]
       },
@@ -5032,7 +5032,7 @@
         "screenshots/nextplayer/2.webp",
         "screenshots/nextplayer/3.webp"
       ],
-      "downloadCount": 16766,
+      "downloadCount": 17277,
       "signingCertSha256": "d3:7c:ab:f3:67:6c:f5:82:24:fb:24:2c:8d:d2:09:12:9d:05:88:03:79:29:5f:aa:a6:d0:fb:60:7b:ec:13:1b",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
@@ -5049,7 +5049,7 @@
         "com.android.launcher.permission.INSTALL_SHORTCUT",
         "dev.anilbeesetti.nextplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.21.0",
         "versionCode": 78,
@@ -5071,7 +5071,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:18.594Z"
+            "verifiedAt": "2026-12-14T20:46:51.766Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -5086,7 +5086,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:18.594Z"
+            "verifiedAt": "2026-12-14T20:46:51.766Z"
           },
           {
             "abi": "x86_64",
@@ -5101,7 +5101,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:18.594Z"
+            "verifiedAt": "2026-12-14T20:46:51.766Z"
           }
         ]
       },
@@ -5147,12 +5147,8 @@
       },
       "addedAt": "2026-10-07",
       "icon": "icons/notallyx.png",
-      "screenshots": [
-        "screenshots/notallyx/1.webp",
-        "screenshots/notallyx/2.webp",
-        "screenshots/notallyx/3.webp"
-      ],
-      "downloadCount": 3530,
+      "screenshots": [],
+      "downloadCount": 3609,
       "signingCertSha256": "d2:14:b6:05:7b:79:f8:25:09:dd:cd:1e:35:19:65:b3:c6:ec:c4:b2:a3:89:6e:5c:df:88:5a:70:a0:b6:1d:fd",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
@@ -5167,7 +5163,7 @@
         "android.permission.WAKE_LOCK",
         "com.philkes.notallyx.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "7.11.4",
         "versionCode": 71140,
@@ -5192,7 +5188,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:17.435Z"
+            "verifiedAt": "2026-12-14T20:46:50.486Z"
           }
         ]
       },
@@ -5240,7 +5236,7 @@
         "screenshots/obtainium/2.webp",
         "screenshots/obtainium/3.webp"
       ],
-      "downloadCount": 317099,
+      "downloadCount": 328014,
       "signingCertSha256": "b3:53:60:1f:6a:1d:5f:d6:60:3a:e2:f5:0b:e8:0c:f3:01:36:7b:86:b6:ab:8b:1f:66:24:3d:a9:6c:d5:73:62",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -5262,7 +5258,7 @@
         "dev.imranr.obtainium.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.7.5",
         "versionCode": 33633,
@@ -5286,7 +5282,7 @@
               "armeabi-v7a",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:23.742Z"
+            "verifiedAt": "2026-12-14T20:46:56.391Z"
           },
           {
             "abi": "arm64-v8a",
@@ -5301,7 +5297,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:23.742Z"
+            "verifiedAt": "2026-12-14T20:46:56.391Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -5316,7 +5312,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:23.742Z"
+            "verifiedAt": "2026-12-14T20:46:56.391Z"
           },
           {
             "abi": "x86_64",
@@ -5331,7 +5327,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:23.742Z"
+            "verifiedAt": "2026-12-14T20:46:56.391Z"
           }
         ]
       },
@@ -5381,7 +5377,7 @@
         "screenshots/opencalc/2.webp",
         "screenshots/opencalc/3.webp"
       ],
-      "downloadCount": 15880,
+      "downloadCount": 15937,
       "signingCertSha256": "21:05:0f:d6:d3:67:98:d9:75:8b:6c:a5:20:2a:eb:50:a5:bb:bd:c7:56:14:1d:94:e3:6f:6c:8c:16:8c:09:59",
       "permissions": [
         "android.permission.SYSTEM_ALERT_WINDOW",
@@ -5389,7 +5385,7 @@
         "android.permission.VIBRATE",
         "com.darkempire78.opencalculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "3.2.1",
         "versionCode": 54,
@@ -5409,7 +5405,7 @@
             "minSdk": 21,
             "targetSdk": 35,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:02:18.590Z"
+            "verifiedAt": "2026-12-14T20:46:51.537Z"
           }
         ]
       },
@@ -5456,14 +5452,14 @@
         "screenshots/openscan/2.webp",
         "screenshots/openscan/3.webp"
       ],
-      "downloadCount": 405,
+      "downloadCount": 410,
       "signingCertSha256": "58:c2:f0:a3:98:50:57:8d:7c:17:c4:38:5f:d4:af:2b:12:91:2e:3a:2b:ef:f8:f3:c7:93:f2:d1:b0:ec:6c:79",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.CAMERA",
         "com.ethereal.openscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "3.1.0",
         "versionCode": 10,
@@ -5487,7 +5483,7 @@
               "armeabi-v7a",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:19.006Z"
+            "verifiedAt": "2026-12-14T20:46:51.963Z"
           }
         ]
       },
@@ -5532,7 +5528,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 856397,
+      "downloadCount": 860679,
       "signingCertSha256": "70:f2:6f:d7:1f:fd:15:18:8d:a1:90:95:c5:11:af:59:5b:dd:87:23:28:d5:a1:a4:9d:69:84:9a:f3:eb:0d:0a",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -5576,7 +5572,7 @@
         "com.android.alarm.permission.SET_ALARM",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.12.2",
         "versionCode": 51,
@@ -5598,7 +5594,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:25.079Z"
+            "verifiedAt": "2026-12-14T20:46:57.097Z"
           }
         ]
       },
@@ -5649,7 +5645,7 @@
         "screenshots/outertune/2.webp",
         "screenshots/outertune/3.webp"
       ],
-      "downloadCount": 441893,
+      "downloadCount": 442327,
       "signingCertSha256": "ac:dd:87:1a:3d:e2:94:7d:32:53:ec:90:cd:c5:3d:1a:07:40:d6:03:8e:25:a6:48:5d:71:89:9e:ef:a9:6d:b8",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -5665,7 +5661,7 @@
         "android.permission.WAKE_LOCK",
         "com.dd3boh.outertune.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.10.1",
         "versionCode": 71,
@@ -5690,7 +5686,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:20.061Z"
+            "verifiedAt": "2026-12-14T20:46:53.156Z"
           }
         ]
       },
@@ -5741,7 +5737,7 @@
         "screenshots/photok/2.webp",
         "screenshots/photok/3.webp"
       ],
-      "downloadCount": 423,
+      "downloadCount": 562,
       "signingCertSha256": "b7:04:a2:d2:d5:8a:37:e9:5a:b2:34:96:c3:9a:81:91:35:b8:7a:03:b9:b3:f4:c1:4d:3f:ed:cc:e9:cc:2c:9a",
       "permissions": [
         "android.permission.CAMERA",
@@ -5756,7 +5752,7 @@
         "android.permission.WAKE_LOCK",
         "dev.leonlatsch.photok.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "3.11.0",
         "versionCode": 88,
@@ -5781,7 +5777,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:20.473Z"
+            "verifiedAt": "2026-12-14T20:46:53.783Z"
           }
         ]
       },
@@ -5833,7 +5829,7 @@
         "screenshots/pipepipe/2.webp",
         "screenshots/pipepipe/3.webp"
       ],
-      "downloadCount": 99885,
+      "downloadCount": 104587,
       "signingCertSha256": "de:c7:34:29:ce:25:63:27:5f:5e:d1:98:25:e4:46:52:b3:2b:36:3a:46:f3:8b:df:f9:ad:6d:cd:e4:84:2d:88",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -5849,7 +5845,7 @@
         "android.permission.WAKE_LOCK",
         "android.permission.WRITE_EXTERNAL_STORAGE"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "5.6.2",
         "versionCode": 111304,
@@ -5871,7 +5867,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:26.156Z"
+            "verifiedAt": "2026-12-14T20:46:59.300Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -5886,7 +5882,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:26.156Z"
+            "verifiedAt": "2026-12-14T20:46:59.300Z"
           },
           {
             "abi": "x86_64",
@@ -5901,7 +5897,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:26.156Z"
+            "verifiedAt": "2026-12-14T20:46:59.300Z"
           },
           {
             "abi": "x86",
@@ -5916,7 +5912,7 @@
             "nativeAbis": [
               "x86"
             ],
-            "verifiedAt": "2026-12-13T19:02:26.156Z"
+            "verifiedAt": "2026-12-14T20:46:59.300Z"
           }
         ]
       },
@@ -5967,7 +5963,7 @@
         "screenshots/pixiv-shaft/2.webp",
         "screenshots/pixiv-shaft/3.webp"
       ],
-      "downloadCount": 3616,
+      "downloadCount": 4308,
       "signingCertSha256": "c6:f9:57:47:17:4c:b6:79:2d:bd:c2:04:91:c4:bd:c3:ad:84:ea:f8:fb:7a:7f:c8:8b:b4:4c:0a:77:33:54:f0",
       "permissions": [
         "android.permission.ACCESS_ADSERVICES_AD_ID",
@@ -5993,7 +5989,7 @@
         "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
         "com.google.android.gms.permission.AD_ID"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "4.9.14",
         "versionCode": 44100,
@@ -6015,7 +6011,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:22.719Z"
+            "verifiedAt": "2026-12-14T20:46:56.047Z"
           }
         ]
       },
@@ -6061,7 +6057,7 @@
         "screenshots/readyou/2.webp",
         "screenshots/readyou/3.webp"
       ],
-      "downloadCount": 29842,
+      "downloadCount": 30020,
       "signingCertSha256": "72:1e:40:43:c4:39:bd:70:c9:0f:46:ae:16:6d:dc:23:3f:c7:5c:12:35:bf:8c:b2:7b:99:a4:df:09:cc:3b:99",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -6074,7 +6070,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "me.ash.reader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.16.2",
         "versionCode": 47,
@@ -6099,7 +6095,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:24.098Z"
+            "verifiedAt": "2026-12-14T20:46:57.180Z"
           }
         ]
       },
@@ -6150,7 +6146,7 @@
         "screenshots/rethinkdns/2.webp",
         "screenshots/rethinkdns/3.webp"
       ],
-      "downloadCount": 15562,
+      "downloadCount": 15839,
       "signingCertSha256": "80:e1:5f:1e:d5:a1:ec:51:2c:51:e1:4a:a2:9b:18:c7:be:fe:13:c1:ac:b6:cf:ec:4b:87:bd:31:d1:71:fe:7f",
       "permissions": [
         "android.permission.ACCESS_BACKGROUND_LOCATION",
@@ -6175,7 +6171,7 @@
         "android.permission.WAKE_LOCK",
         "com.celzero.bravedns.izzy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "v0.5.8",
         "versionCode": 90000070,
@@ -6199,7 +6195,7 @@
               "armeabi-v7a",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:32.994Z"
+            "verifiedAt": "2026-12-14T20:47:05.601Z"
           },
           {
             "abi": "arm64-v8a",
@@ -6214,7 +6210,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:32.994Z"
+            "verifiedAt": "2026-12-14T20:47:05.601Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -6229,7 +6225,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:32.994Z"
+            "verifiedAt": "2026-12-14T20:47:05.601Z"
           },
           {
             "abi": "x86_64",
@@ -6244,7 +6240,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:32.994Z"
+            "verifiedAt": "2026-12-14T20:47:05.601Z"
           },
           {
             "abi": "x86",
@@ -6259,7 +6255,7 @@
             "nativeAbis": [
               "x86"
             ],
-            "verifiedAt": "2026-12-13T19:02:32.994Z"
+            "verifiedAt": "2026-12-14T20:47:05.601Z"
           }
         ]
       },
@@ -6310,7 +6306,7 @@
       "addedAt": "2026-10-07",
       "icon": null,
       "screenshots": [],
-      "downloadCount": 5242954,
+      "downloadCount": 5269181,
       "signingCertSha256": "b6:36:2c:6e:a7:88:8e:fd:15:c0:80:0f:48:07:86:ad:0f:5b:13:3b:4f:84:e1:2d:46:af:ba:5f:9e:ac:12:23",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -6332,7 +6328,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "app.revanced.manager.flutter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.6.0",
         "versionCode": 200600099,
@@ -6356,7 +6352,7 @@
               "armeabi-v7a",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:26.334Z"
+            "verifiedAt": "2026-12-14T20:46:59.504Z"
           }
         ]
       },
@@ -6403,7 +6399,7 @@
       "addedAt": "2026-10-08",
       "icon": "icons/rtranslator.png",
       "screenshots": [],
-      "downloadCount": 33388,
+      "downloadCount": 33573,
       "signingCertSha256": "7c:6f:90:12:c1:5f:f6:3a:8f:7f:11:5d:30:a8:5d:02:31:a2:3e:9b:bd:17:b0:17:bb:d6:42:65:33:0a:60:0e",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -6424,7 +6420,7 @@
         "android.permission.WAKE_LOCK",
         "nie.translator.rtranslator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.1.5",
         "versionCode": 25,
@@ -6449,7 +6445,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:26.789Z"
+            "verifiedAt": "2026-12-14T20:46:59.309Z"
           }
         ]
       },
@@ -6507,7 +6503,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/sd-maid-se.png",
       "screenshots": [],
-      "downloadCount": 20454,
+      "downloadCount": 26977,
       "signingCertSha256": "f4:90:03:2b:e5:38:3f:55:90:04:95:fa:7f:c2:07:ec:e2:e7:86:a5:c2:c6:cc:52:02:7b:99:54:8a:9c:e9:38",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -6533,7 +6529,7 @@
         "eu.darken.sdmse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.3.0-rc0",
         "versionCode": 20300000,
@@ -6558,7 +6554,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:28.269Z"
+            "verifiedAt": "2026-12-14T20:47:01.634Z"
           }
         ]
       },
@@ -6605,7 +6601,7 @@
         "screenshots/seal/2.webp",
         "screenshots/seal/3.webp"
       ],
-      "downloadCount": 3213350,
+      "downloadCount": 3218761,
       "signingCertSha256": "44:93:58:2a:41:48:df:38:fc:26:90:73:c8:78:7c:31:c4:31:ed:5b:6d:62:71:08:92:a0:40:6f:f5:0c:4d:67",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -6620,7 +6616,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "com.junkfood.seal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.13.1",
         "versionCode": 11314,
@@ -6645,7 +6641,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:36.810Z"
+            "verifiedAt": "2026-12-14T20:47:09.366Z"
           },
           {
             "abi": "arm64-v8a",
@@ -6660,7 +6656,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:36.810Z"
+            "verifiedAt": "2026-12-14T20:47:09.366Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -6675,7 +6671,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:36.810Z"
+            "verifiedAt": "2026-12-14T20:47:09.366Z"
           },
           {
             "abi": "x86_64",
@@ -6690,7 +6686,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:36.810Z"
+            "verifiedAt": "2026-12-14T20:47:09.366Z"
           },
           {
             "abi": "x86",
@@ -6705,7 +6701,7 @@
             "nativeAbis": [
               "x86"
             ],
-            "verifiedAt": "2026-12-13T19:02:36.810Z"
+            "verifiedAt": "2026-12-14T20:47:09.366Z"
           }
         ]
       },
@@ -6753,7 +6749,7 @@
       "addedAt": "2026-10-08",
       "icon": "icons/secure-camera.png",
       "screenshots": [],
-      "downloadCount": 8553,
+      "downloadCount": 1248,
       "signingCertSha256": "64:36:b1:55:b9:17:c2:f9:a9:ed:1d:15:c4:99:3a:59:68:ff:ab:c9:49:47:c1:3f:2a:ee:e1:4b:7b:27:ed:59",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -6766,23 +6762,23 @@
         "android.permission.WAKE_LOCK",
         "app.grapheneos.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
-        "versionName": "94",
-        "versionCode": 94,
-        "tag": "94",
-        "publishedAt": "2026-11-20T23:45:28Z",
-        "releaseUrl": "https://github.com/GrapheneOS/Camera/releases/tag/94",
-        "changelog": "This is a maintenance release fixing most of the known bugs in the app. This release doesn't include our in-progress replacement of the entire user interface. The user interface overhaul will be shipped after it's completed and doesn't have any significant regressions after extensive testing. After the user interface overhaul is shipped, many new features will be gradually added to the app. It's the same approach we've done with our Messaging app by the same team.\r\n\r\n## Camera modes\r\n\r\n* The mode strip follows your finger as you swipe it, and the camera switches to the new mode only once the strip settles\r\n* Switching modes is faster: the preview frame for the transition is copied in the background, and support for taking photos while recording and the zoom state of extension modes are no longer checked on every switch\r\n* The blurred still shown during a mode switch fills the preview instead of being letterboxed\r\n* The blurred still is taken down when a tap takes back a mode switch while the strip is still gliding\r\n* The mode strip no longer ends up on a mode the camera never switched to when a touch catches it mid-glide, when a mode is picked with a key or an accessibility action, or when a key, mouse wheel, or accessibility service scrolls it\r\n\r\n## Video recording\r\n\r\n* Recording stops with a message shortly before storage is full instead of running until it fills up\r\n* A recording cut off by full storage or an encoder failure keeps what it recorded and plays, instead of the whole video being lost\r\n* After the system camera service restarts, the camera comes back on its own instead of staying unusable until you leave the app; a recording cut off by the restart is stopped with a message saying why\r\n* Leaving and returning to the app while a recording is starting no longer leaves the camera acting as if it were recording with no recording running\r\n\r\n## Photos\r\n\r\n* Photos taken in extension modes such as Night are no longer saved with megabytes of padding after the im",
+        "versionName": "95",
+        "versionCode": 95,
+        "tag": "95",
+        "publishedAt": "2026-12-14T07:01:24Z",
+        "releaseUrl": "https://github.com/GrapheneOS/Camera/releases/tag/95",
+        "changelog": "This is a minor maintenance release in the lead up to our in-progress major user interface overhaul.\r\n\r\nNotable changes in version 95:\r\n\r\n* fix a crash when switching to an extension mode such as Night with Zero Shutter Lag (ZSL) enabled\r\n* update AndroidX Camera (CameraX) library to 1.7.0\r\n* update Android Gradle plugin to 9.5.3\r\n* update Kotlin to 2.5.0\r\n* update KSP to 2.3.15\r\n* update Gradle to 9.9.4\r\n\r\nA full list of changes from the previous release (version 94) is available through the [Git commit log between the releases](https://github.com/GrapheneOS/Camera/compare/94...95).\r\n\r\n----\r\n\r\nThis app is [available through the Play Store with the `app.grapheneos.camera.play` app id](https://play.google.com/store/apps/details?id=app.grapheneos.camera.play). Play Store releases go through review and it usually takes around 1 to 2 days before the Play Store pushes out the update to users. Play Store releases use Play Signing, so we use a separate app id from the releases we publish ourselves to avoid conflicts and to distinguish between them. Each release is initially pushed out through the Beta channel followed by the Stable channel.\r\n\r\nReleases of the app signed by GrapheneOS with the `app.grapheneos.camera` app id are published in the [GrapheneOS App Store](https://github.com/GrapheneOS/AppStore/releases) which provides fully automatic updates. Each release is initially pushed out through the Alpha channel, followed by the Beta channel and then finally the Stable channel. These releases are also bundled as part of GrapheneOS and published on GitHub.\r\n\r\n**GrapheneOS users must obtain GrapheneOS app updates through our App Store since verified boot metadata is required for out-of-band system app updates on GrapheneOS as part of extending verified boot to them.**",
         "assets": [
           {
             "abi": "universal",
-            "url": "https://github.com/GrapheneOS/Camera/releases/download/94/Camera-94.apk",
-            "sha256": "0794221775c9c62f9c56ec9f9a74d2bfc94c04a15223159d72841113a86eb1d8",
-            "size": 3874447,
+            "url": "https://github.com/GrapheneOS/Camera/releases/download/95/Camera-95.apk",
+            "sha256": "7fe4c474a1ce162f0d508191d359e77ec7d18fa435fd6976f65363343e3611ef",
+            "size": 3940191,
             "signingCertSha256": "64:36:b1:55:b9:17:c2:f9:a9:ed:1d:15:c4:99:3a:59:68:ff:ab:c9:49:47:c1:3f:2a:ee:e1:4b:7b:27:ed:59",
-            "versionCode": 94,
-            "versionName": "94",
+            "versionCode": 95,
+            "versionName": "95",
             "minSdk": 29,
             "targetSdk": 37,
             "nativeAbis": [
@@ -6791,14 +6787,14 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:28.020Z"
+            "verifiedAt": "2026-12-14T20:47:00.998Z"
           }
         ]
       },
       "artifact": {
-        "url": "https://github.com/GrapheneOS/Camera/releases/download/94/Camera-94.apk",
-        "sha256": "0794221775c9c62f9c56ec9f9a74d2bfc94c04a15223159d72841113a86eb1d8",
-        "size": 3874447,
+        "url": "https://github.com/GrapheneOS/Camera/releases/download/95/Camera-95.apk",
+        "sha256": "7fe4c474a1ce162f0d508191d359e77ec7d18fa435fd6976f65363343e3611ef",
+        "size": 3940191,
         "abi": "universal"
       }
     },
@@ -6838,14 +6834,14 @@
       "addedAt": "2026-10-07",
       "icon": "icons/shattered-pixel-dungeon.png",
       "screenshots": [],
-      "downloadCount": 6348,
+      "downloadCount": 6579,
       "signingCertSha256": "d4:5f:76:0b:89:60:8b:4b:25:3a:3b:16:0d:c2:70:7f:1f:f4:e8:dd:8c:a4:d2:e8:e1:b8:1c:2c:72:d8:17:53",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.INTERNET",
         "android.permission.VIBRATE"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "4.0.3",
         "versionCode": 932,
@@ -6870,7 +6866,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:30.466Z"
+            "verifiedAt": "2026-12-14T20:47:03.966Z"
           }
         ]
       },
@@ -6918,7 +6914,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/shizuku.png",
       "screenshots": [],
-      "downloadCount": 4315341,
+      "downloadCount": 4337555,
       "signingCertSha256": "26:8b:55:90:e8:68:fb:08:ba:e7:e0:ac:41:35:64:cd:1f:f8:8f:5c:cf:f7:4a:f9:db:d0:dc:91:8e:30:db:30",
       "permissions": [
         "android.permission.FOREGROUND_SERVICE",
@@ -6928,7 +6924,7 @@
         "android.permission.WRITE_SECURE_SETTINGS",
         "moe.shizuku.manager.permission.MANAGER"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "13.6.0.r1086.2650830c",
         "versionCode": 1086,
@@ -6953,7 +6949,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:31.267Z"
+            "verifiedAt": "2026-12-14T20:47:04.432Z"
           }
         ]
       },
@@ -7000,12 +6996,12 @@
       "addedAt": "2026-10-07",
       "icon": "icons/sgtpuzzles.png",
       "screenshots": [],
-      "downloadCount": 4832,
+      "downloadCount": 4943,
       "signingCertSha256": "f7:15:81:ec:7d:70:41:53:ba:c3:4a:b1:48:d9:25:68:3d:b9:20:71:22:a2:93:3b:28:c0:4c:a2:e4:f2:84:53",
       "permissions": [
         "name.boyle.chris.sgtpuzzles.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2025-09-12-1919-23762278",
         "versionCode": 149,
@@ -7030,7 +7026,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:30.039Z"
+            "verifiedAt": "2026-12-14T20:47:02.996Z"
           }
         ]
       },
@@ -7082,7 +7078,7 @@
         "screenshots/simplex/2.webp",
         "screenshots/simplex/3.webp"
       ],
-      "downloadCount": 9814,
+      "downloadCount": 11993,
       "signingCertSha256": "3c:52:c4:fd:3c:ad:1c:07:c9:b0:0a:70:80:e3:58:fa:b9:fe:fc:b8:af:5a:ec:14:77:65:f1:6d:0f:21:ad:85",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -7108,7 +7104,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "chat.simplex.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "7.1.7",
         "versionCode": 403,
@@ -7130,7 +7126,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:36.760Z"
+            "verifiedAt": "2026-12-14T20:47:09.823Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -7145,7 +7141,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:36.760Z"
+            "verifiedAt": "2026-12-14T20:47:09.823Z"
           }
         ]
       },
@@ -7194,7 +7190,7 @@
         "screenshots/simpmusic/2.webp",
         "screenshots/simpmusic/3.webp"
       ],
-      "downloadCount": 6980,
+      "downloadCount": 9878,
       "signingCertSha256": "76:c5:3b:d8:13:ae:8f:1c:e2:77:8f:78:14:b5:15:78:57:19:bf:9a:82:c6:be:e0:3b:8b:2d:fd:70:60:55:a1",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
@@ -7214,7 +7210,7 @@
         "androidx.car.app.MEDIA_TEMPLATES",
         "com.maxrave.simpmusic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.8.0",
         "versionCode": 65,
@@ -7238,7 +7234,7 @@
               "armeabi-v7a",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:37.207Z"
+            "verifiedAt": "2026-12-14T20:47:10.698Z"
           },
           {
             "abi": "arm64-v8a",
@@ -7253,7 +7249,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:37.207Z"
+            "verifiedAt": "2026-12-14T20:47:10.698Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -7268,7 +7264,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:37.207Z"
+            "verifiedAt": "2026-12-14T20:47:10.698Z"
           },
           {
             "abi": "x86_64",
@@ -7283,7 +7279,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:37.207Z"
+            "verifiedAt": "2026-12-14T20:47:10.698Z"
           }
         ]
       },
@@ -7329,7 +7325,7 @@
         "screenshots/super-productivity/2.webp",
         "screenshots/super-productivity/3.webp"
       ],
-      "downloadCount": 4120,
+      "downloadCount": 4503,
       "signingCertSha256": "16:3c:87:6b:91:7d:76:20:a3:92:92:cc:9d:7c:3c:df:0c:3c:65:93:24:ab:45:9d:5d:af:d9:b9:97:11:17:aa",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -7344,7 +7340,7 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "com.superproductivity.superproductivity.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "20.3.2",
         "versionCode": 2003029000,
@@ -7364,7 +7360,7 @@
             "minSdk": 24,
             "targetSdk": 36,
             "nativeAbis": [],
-            "verifiedAt": "2026-12-13T19:02:35.488Z"
+            "verifiedAt": "2026-12-14T20:47:08.764Z"
           }
         ]
       },
@@ -7415,7 +7411,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/syncthing-fork.png",
       "screenshots": [],
-      "downloadCount": 58550,
+      "downloadCount": 3512,
       "signingCertSha256": "d3:74:b8:de:50:57:01:31:43:c7:d1:51:5a:01:55:98:c2:df:40:3b:e8:16:0c:ae:01:a5:8c:22:7e:6e:86:aa",
       "permissions": [
         "android.permission.ACCESS_BACKGROUND_LOCATION",
@@ -7439,51 +7435,51 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "com.github.catfriend1.syncthingfork.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
-        "versionName": "2.2.0.0",
-        "versionCode": 2020000,
-        "tag": "v2.2.0.0",
-        "publishedAt": "2026-12-08T10:59:34Z",
-        "releaseUrl": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.0",
-        "changelog": "### Enhancements\r\n- feat(MainActivity): add setting to hide quick exit button (#464)\r\n\r\n### Fixes\r\n- Syncthing v2.2.0 upstream security fix [read more](https://github.com/syncthing/syncthing/releases/#release-v2.2.0)\r\n- fix(ConfigXml): update model (#465)\r\n- fix(MainActivity): handle missing local network permission on resume (#466)\r\n- fix(ConfigXml): preserve device group (#463)\r\n\r\n### Other\r\n- updated dependencies\r\n- updated translations",
+        "versionName": "2.2.0.1",
+        "versionCode": 2020001,
+        "tag": "v2.2.0.1",
+        "publishedAt": "2026-12-14T17:27:44Z",
+        "releaseUrl": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.1",
+        "changelog": "### Enhancements\r\n- feat(folder, ui): add max file size to trashcan and simple versioners by @researchxxl\r\n- feat(run-conditions): add a configurable minimum battery level (#472) by @anchoringpoint\r\n\r\n### Fixes\r\n- fix(ConfigXml): null must be written as empty string\r\n- fix(model): properly persist all config.xml options\r\n- fix(SyncthingService): kill process needs to be before port check\r\n\r\n### Other\r\n- updated go to 1.27.5\r\n- updated translations",
         "assets": [
           {
             "abi": "arm64-v8a",
-            "url": "https://github.com/researchxxl/syncthing-android/releases/download/v2.2.0.0/com.github.catfriend1.syncthingfork_release_v2.2.0.0_arm64-v8a.apk",
-            "sha256": "844db134b16a98e339fdb09409dbdfa5055008a347dcdfdb89f99a4d35d76637",
-            "size": 19339505,
+            "url": "https://github.com/researchxxl/syncthing-android/releases/download/v2.2.0.1/com.github.catfriend1.syncthingfork_release_v2.2.0.1_arm64-v8a.apk",
+            "sha256": "73ecfd6fc7e0c5596ccc96f60131333e84a5e9d4b2739790ec734f8dbe8bbb7b",
+            "size": 19364081,
             "signingCertSha256": "d3:74:b8:de:50:57:01:31:43:c7:d1:51:5a:01:55:98:c2:df:40:3b:e8:16:0c:ae:01:a5:8c:22:7e:6e:86:aa",
-            "versionCode": 2020000,
-            "versionName": "2.2.0.0",
+            "versionCode": 2020001,
+            "versionName": "2.2.0.1",
             "minSdk": 23,
             "targetSdk": 37,
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:38.759Z"
+            "verifiedAt": "2026-12-14T20:47:12.024Z"
           },
           {
             "abi": "armeabi-v7a",
-            "url": "https://github.com/researchxxl/syncthing-android/releases/download/v2.2.0.0/com.github.catfriend1.syncthingfork_release_v2.2.0.0_armeabi-v7a.apk",
-            "sha256": "90c7935ae5d1d4cbd0922851e7bb32faef59aa67694467b98365071f01e9b163",
-            "size": 19888373,
+            "url": "https://github.com/researchxxl/syncthing-android/releases/download/v2.2.0.1/com.github.catfriend1.syncthingfork_release_v2.2.0.1_armeabi-v7a.apk",
+            "sha256": "4854532b9f7dc8c0288ee1e80faeb0ff5699e09d3170a5b0bfc801e04363062b",
+            "size": 19912949,
             "signingCertSha256": "d3:74:b8:de:50:57:01:31:43:c7:d1:51:5a:01:55:98:c2:df:40:3b:e8:16:0c:ae:01:a5:8c:22:7e:6e:86:aa",
-            "versionCode": 2020000,
-            "versionName": "2.2.0.0",
+            "versionCode": 2020001,
+            "versionName": "2.2.0.1",
             "minSdk": 23,
             "targetSdk": 37,
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:38.759Z"
+            "verifiedAt": "2026-12-14T20:47:12.024Z"
           }
         ]
       },
       "artifact": {
-        "url": "https://github.com/researchxxl/syncthing-android/releases/download/v2.2.0.0/com.github.catfriend1.syncthingfork_release_v2.2.0.0_arm64-v8a.apk",
-        "sha256": "844db134b16a98e339fdb09409dbdfa5055008a347dcdfdb89f99a4d35d76637",
-        "size": 19339505,
+        "url": "https://github.com/researchxxl/syncthing-android/releases/download/v2.2.0.1/com.github.catfriend1.syncthingfork_release_v2.2.0.1_arm64-v8a.apk",
+        "sha256": "73ecfd6fc7e0c5596ccc96f60131333e84a5e9d4b2739790ec734f8dbe8bbb7b",
+        "size": 19364081,
         "abi": "arm64-v8a"
       }
     },
@@ -7529,7 +7525,7 @@
         "screenshots/termux/2.webp",
         "screenshots/termux/3.webp"
       ],
-      "downloadCount": 2926804,
+      "downloadCount": 2935306,
       "signingCertSha256": "b6:da:01:48:0e:ef:d5:fb:f2:cd:37:71:b8:d1:02:1e:c7:91:30:4b:dd:6c:4b:f4:1d:3f:aa:ba:d4:8e:e5:e1",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -7550,7 +7546,7 @@
         "android.permission.WRITE_SECURE_SETTINGS",
         "com.android.alarm.permission.SET_ALARM"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.119.0-beta.3",
         "versionCode": 1022,
@@ -7575,7 +7571,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:40.303Z"
+            "verifiedAt": "2026-12-14T20:47:12.344Z"
           },
           {
             "abi": "arm64-v8a",
@@ -7590,7 +7586,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:40.303Z"
+            "verifiedAt": "2026-12-14T20:47:12.344Z"
           }
         ]
       },
@@ -7635,7 +7631,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/trail-sense.png",
       "screenshots": [],
-      "downloadCount": 6394,
+      "downloadCount": 6784,
       "signingCertSha256": "d3:b7:cb:bc:63:3f:7c:1b:e2:ca:a2:f7:5f:b0:72:ee:9b:40:fd:10:fa:af:96:42:69:2b:27:c4:af:5e:c4:a7",
       "permissions": [
         "android.permission.ACCESS_BACKGROUND_LOCATION",
@@ -7656,7 +7652,7 @@
         "android.permission.WAKE_LOCK",
         "com.kylecorry.trail_sense.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "8.3.1",
         "versionCode": 150,
@@ -7681,7 +7677,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:38.774Z"
+            "verifiedAt": "2026-12-14T20:47:11.631Z"
           }
         ]
       },
@@ -7729,7 +7725,7 @@
         "screenshots/transportr/2.webp",
         "screenshots/transportr/3.webp"
       ],
-      "downloadCount": 3650,
+      "downloadCount": 3653,
       "signingCertSha256": "39:bd:8e:0f:54:c8:ab:87:ac:21:c0:7a:15:b3:0f:c9:5c:df:f1:d2:5d:75:df:02:9d:52:3b:18:df:86:4b:79",
       "permissions": [
         "android.permission.ACCESS_COARSE_LOCATION",
@@ -7739,7 +7735,7 @@
         "android.permission.INTERNET",
         "com.android.launcher.permission.INSTALL_SHORTCUT"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "2.2.3",
         "versionCode": 127,
@@ -7764,7 +7760,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:39.165Z"
+            "verifiedAt": "2026-12-14T20:47:12.411Z"
           }
         ]
       },
@@ -7813,7 +7809,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/unciv.png",
       "screenshots": [],
-      "downloadCount": 181,
+      "downloadCount": 963,
       "signingCertSha256": "7d:6e:6b:ea:76:81:61:c3:d8:da:8b:3f:b0:0d:ef:53:77:ef:fe:65:dc:72:68:48:2f:8f:77:9b:b4:fc:6e:2e",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -7824,7 +7820,7 @@
         "android.permission.WAKE_LOCK",
         "com.unciv.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "5.0.7",
         "versionCode": 1292,
@@ -7849,7 +7845,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:40.828Z"
+            "verifiedAt": "2026-12-14T20:47:13.859Z"
           }
         ]
       },
@@ -7896,7 +7892,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/vcmi.png",
       "screenshots": [],
-      "downloadCount": 10298,
+      "downloadCount": 10366,
       "signingCertSha256": "26:20:79:25:96:2c:cd:73:f5:3b:e4:c4:99:9c:f2:53:32:85:31:41:9f:25:86:ae:25:10:4a:31:89:86:70:44",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -7904,7 +7900,7 @@
         "android.permission.VIBRATE",
         "is.xyz.vcmi.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.7.5",
         "versionCode": 1770,
@@ -7926,7 +7922,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:41.885Z"
+            "verifiedAt": "2026-12-14T20:47:15.605Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -7941,7 +7937,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:41.885Z"
+            "verifiedAt": "2026-12-14T20:47:15.605Z"
           }
         ]
       },
@@ -7989,7 +7985,7 @@
       "addedAt": "2026-10-07",
       "icon": "icons/vela.png",
       "screenshots": [],
-      "downloadCount": 35870,
+      "downloadCount": 35899,
       "signingCertSha256": "29:93:8b:48:58:06:3e:42:e6:77:ff:95:c9:01:cd:48:24:8a:7f:03:2a:3a:e8:5f:9b:9e:56:17:56:8b:0d:36",
       "permissions": [
         "android.car.permission.CAR_INFO",
@@ -8011,7 +8007,7 @@
         "androidx.car.app.NAVIGATION_TEMPLATES",
         "app.vela.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "0.5.2621",
         "versionCode": 46210,
@@ -8036,7 +8032,7 @@
               "x86",
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:43.281Z"
+            "verifiedAt": "2026-12-14T20:47:16.065Z"
           }
         ]
       },
@@ -8174,7 +8170,7 @@
         "screenshots/ytdlnis/2.webp",
         "screenshots/ytdlnis/3.webp"
       ],
-      "downloadCount": 11099,
+      "downloadCount": 11247,
       "signingCertSha256": "26:36:45:cb:52:72:eb:29:07:59:fe:1f:59:14:9a:e2:4d:f6:ce:17:1e:9f:66:66:ee:ad:98:1d:3f:c6:4c:95",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
@@ -8200,7 +8196,7 @@
         "com.deniscerri.ytdl.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
         "moe.shizuku.manager.permission.API_V23"
       ],
-      "resolvedAt": "2026-12-13T19:03:33.316Z",
+      "resolvedAt": "2026-12-14T20:48:06.944Z",
       "release": {
         "versionName": "1.9.1.1",
         "versionCode": 109010104,
@@ -8222,7 +8218,7 @@
             "nativeAbis": [
               "arm64-v8a"
             ],
-            "verifiedAt": "2026-12-13T19:02:46.183Z"
+            "verifiedAt": "2026-12-14T20:47:18.668Z"
           },
           {
             "abi": "armeabi-v7a",
@@ -8237,7 +8233,7 @@
             "nativeAbis": [
               "armeabi-v7a"
             ],
-            "verifiedAt": "2026-12-13T19:02:46.183Z"
+            "verifiedAt": "2026-12-14T20:47:18.668Z"
           },
           {
             "abi": "x86_64",
@@ -8252,7 +8248,7 @@
             "nativeAbis": [
               "x86_64"
             ],
-            "verifiedAt": "2026-12-13T19:02:46.183Z"
+            "verifiedAt": "2026-12-14T20:47:18.668Z"
           },
           {
             "abi": "x86",
@@ -8267,7 +8263,7 @@
             "nativeAbis": [
               "x86"
             ],
-            "verifiedAt": "2026-12-13T19:02:46.183Z"
+            "verifiedAt": "2026-12-14T20:47:18.668Z"
           }
         ]
       },
