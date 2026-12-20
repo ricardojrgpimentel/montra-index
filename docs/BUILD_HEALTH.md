@@ -1,10 +1,10 @@
 # Estado da construção
 
-Actualizado em 2026-12-20 10:07:53Z. 1 app(s) falharam e ficaram com a versão já publicada (ou de fora, quando não havia nenhuma).
+Actualizado em 2026-12-20 20:03:48Z. 1 app(s) falharam e ficaram com a versão já publicada (ou de fora, quando não havia nenhuma).
 
 ## voice
 
-- falha desde 2026-12-06 13:26:45Z; última tentativa em 2026-12-20 10:07:53Z
+- falha desde 2026-12-06 13:26:45Z; última tentativa em 2026-12-20 20:03:48Z
 - mantém a versão 26.11.1 (resolvida em 2026-12-05 22:44:28Z)
 - entrada: provider github, repo PaulWoitaschek/Voice, assetPattern app-free-release.apk
 - motivo:
