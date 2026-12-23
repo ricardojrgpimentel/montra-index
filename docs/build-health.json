@@ -1,23 +1,9 @@
 {
-  "updatedAt": "2026-12-23T11:29:06.495Z",
+  "updatedAt": "2026-12-23T21:20:51.927Z",
   "apps": {
-    "vela": {
-      "failingSince": "2026-12-21T23:01:51.539Z",
-      "lastFailureAt": "2026-12-23T11:29:06.495Z",
-      "lastError": "nenhum release de PimpinPumpkin/Vela tem assets que caiam em assetPattern=\"vela-maps-v*.apk\". Assets vistos: vela-maps-all.apk, vela-maps-arm64.apk, vela-maps-armv7.apk, vela-maps-x86.apk, vela-maps-x86_64.apk",
-      "published": {
-        "versionName": "0.5.2621",
-        "resolvedAt": "2026-12-21T11:47:55.212Z"
-      },
-      "release": {
-        "provider": "github",
-        "repo": "PimpinPumpkin/Vela",
-        "assetPattern": "vela-maps-v*.apk"
-      }
-    },
     "voice": {
       "failingSince": "2026-12-06T13:26:45.092Z",
-      "lastFailureAt": "2026-12-23T11:29:06.495Z",
+      "lastFailureAt": "2026-12-23T21:20:51.927Z",
       "lastError": "nenhum release de PaulWoitaschek/Voice tem assets que caiam em assetPattern=\"app-free-release.apk\". Assets vistos: voice-foss-release.apk, voice-release.apk",
       "published": {
         "versionName": "26.11.1",
@@ -27,6 +13,20 @@
         "provider": "github",
         "repo": "PaulWoitaschek/Voice",
         "assetPattern": "app-free-release.apk"
+      }
+    },
+    "vela": {
+      "failingSince": "2026-12-21T23:01:51.539Z",
+      "lastFailureAt": "2026-12-23T21:20:51.927Z",
+      "lastError": "nenhum release de PimpinPumpkin/Vela tem assets que caiam em assetPattern=\"vela-maps-v*.apk\". Assets vistos: vela-maps-all.apk, vela-maps-arm64.apk, vela-maps-armv7.apk, vela-maps-x86.apk, vela-maps-x86_64.apk",
+      "published": {
+        "versionName": "0.5.2621",
+        "resolvedAt": "2026-12-21T11:47:55.212Z"
+      },
+      "release": {
+        "provider": "github",
+        "repo": "PimpinPumpkin/Vela",
+        "assetPattern": "vela-maps-v*.apk"
       }
     }
   }
