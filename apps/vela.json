@@ -28,7 +28,13 @@
   "release": {
     "provider": "github",
     "repo": "PimpinPumpkin/Vela",
-    "assetPattern": "vela-maps-v*.apk"
+    "abiAssets": {
+      "universal": "vela-maps-all.apk",
+      "arm64-v8a": "vela-maps-arm64.apk",
+      "armeabi-v7a": "vela-maps-armv7.apk",
+      "x86_64": "vela-maps-x86_64.apk",
+      "x86": "vela-maps-x86.apk"
+    }
   },
   "playStore": {
     "present": false

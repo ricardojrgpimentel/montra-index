@@ -118,7 +118,10 @@ async function main() {
   }
   await writeJson(path.join(output, "manifest.json"), manifest);
   log.info(`${manifest.proposals.length} propostas, ${manifest.skipped.length} ignoradas, ${manifest.failed.length} falharam.`);
-  if (manifest.failed.length) process.exitCode = 1;
+  // Numa escolha manual, uma falha é resposta a um pedido e o run fica vermelho. Na
+  // automática é rotina (uma licença por confirmar, um padrão ambíguo): fica no
+  // resumo, senão o agendamento vivia vermelho e deixava de avisar do que importa.
+  if (manifest.failed.length && process.env.AUTOMATIC !== "true") process.exitCode = 1;
 }
 
 await main();

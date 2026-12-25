@@ -1,7 +1,19 @@
 name: propose-apps
 
-# Seleção explícita do mantenedor. Um PR em rascunho por app; sem auto-merge.
+# Um PR em rascunho por app; sem auto-merge. As apps vêm da escolha do mantenedor
+# (Run workflow) ou do discover-apps, que chama este workflow com as que passaram a
+# inspeção sem pontos por decidir.
 on:
+  workflow_call:
+    inputs:
+      repositories:
+        description: "owner/repo, separados por vírgulas (máximo 5)"
+        type: string
+        required: true
+      automatic:
+        description: "Escolhidas pela descoberta: uma app que falha não falha o run"
+        type: boolean
+        default: false
   workflow_dispatch:
     inputs:
       repositories:
@@ -47,6 +59,7 @@ jobs:
       - name: preparar e verificar as apps escolhidas
         env:
           SELECTED_REPOS: ${{ inputs.repositories }}
+          AUTOMATIC: ${{ inputs.automatic }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node tools/prepare-proposals.mjs --output .cache/proposals
       - name: resultado da preparação
@@ -103,4 +116,5 @@ jobs:
       - name: abrir um PR em rascunho por app
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTOMATIC: ${{ inputs.automatic }}
         run: node tools/publish-proposals.mjs .cache/proposals/manifest.json
