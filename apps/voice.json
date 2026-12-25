@@ -39,7 +39,7 @@
   "release": {
     "provider": "github",
     "repo": "PaulWoitaschek/Voice",
-    "assetPattern": "app-free-release.apk"
+    "assetPattern": "voice-foss-release.apk"
   },
   "playStore": {
     "present": true,
@@ -50,7 +50,7 @@
   "verification": {
     "signingCertSha256": "11:a4:ca:ee:0b:a3:eb:5a:35:2d:11:25:ab:d3:29:25:20:9e:89:60:15:a5:d9:ca:0f:d9:f8:2d:ae:20:4f:aa",
     "pinnedAt": "2026-10-08",
-    "notes": "Primeiro pin: certificado verificado com apksigner no APK oficial app-free-release.apk (26.6.1-5406001)."
+    "notes": "Primeiro pin: certificado verificado com apksigner no APK oficial app-free-release.apk (26.6.1-5406001). Em 26.11.2 o projeto mudou o nome do sabor free para foss (PaulWoitaschek/Voice#4308, #4293); o mesmo certificado foi confirmado em voice-foss-release.apk (26.12.5-5449966). O voice-release.apk é a variante da Play, com faturação e ID de publicidade."
   },
   "notes": "Entrada revista em 2026-10-08. Código e licença: https://github.com/PaulWoitaschek/Voice/blob/HEAD/LICENSE.md. Release oficial inspecionado: https://github.com/PaulWoitaschek/Voice/releases/download/26.6.1-5406001/app-free-release.apk. SPDX confirmado também nos metadados F-Droid: https://gitlab.com/fdroid/fdroiddata/-/raw/master/metadata/de.ph1b.audiobook.yml.",
   "links": {

@@ -1,7 +1,8 @@
 name: discover-apps
 
-# Descobre candidatas; a revisão das entradas continua a ser feita em apps/.
-# Os relatórios são artefactos do Actions, sem alterações ao catálogo assinado.
+# Descobre candidatas e abre um PR em rascunho para as mais promissoras. Nenhuma
+# entra no catálogo sem revisão: o merge é sempre do mantenedor. O relatório completo
+# fica como artefacto do Actions.
 on:
   schedule:
     - cron: "29 7 * * 1,3,5"
@@ -25,9 +26,14 @@ on:
         description: "Repositórios específicos, owner/repo, separados por vírgulas"
         type: string
         required: false
+      propose:
+        description: "Abrir PRs em rascunho para as melhores candidatas"
+        type: boolean
+        default: true
 
 permissions:
   contents: read
+  pull-requests: read
 
 concurrency:
   group: discover-apps-${{ github.ref }}
@@ -37,6 +43,8 @@ jobs:
   discover:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    outputs:
+      repositories: ${{ steps.select.outputs.repositories }}
     env:
       REPORT_DIR: ${{ github.workspace }}/.cache/discovery
     steps:
@@ -86,6 +94,12 @@ jobs:
           else
             echo "A descoberta não terminou. Consulta o log da execução; não foi gerado um relatório novo." >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: escolher as candidatas a propor
+        id: select
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.propose)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/select-proposals.mjs "$REPORT_DIR/discovery-report.json"
       - name: guardar relatório e log para revisão
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
@@ -94,3 +108,15 @@ jobs:
           path: ${{ env.REPORT_DIR }}/
           if-no-files-found: warn
           retention-days: 90
+
+  propose:
+    needs: discover
+    if: needs.discover.outputs.repositories != ''
+    # O teto que o workflow chamado pode usar; só o job que publica pede escrita.
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: ./.github/workflows/propose-apps.yml
+    with:
+      repositories: ${{ needs.discover.outputs.repositories }}
+      automatic: true

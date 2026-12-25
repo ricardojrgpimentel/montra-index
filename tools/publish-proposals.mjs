@@ -21,6 +21,7 @@ if (!token) throw new Error("Token em falta.");
 const owner = catalogue.split("/")[0];
 const prefix = `/repos/${catalogue}`;
 const results = { created: [], skipped: [...(manifest.skipped ?? [])], failed: [...(manifest.failed ?? [])] };
+const preparationFailures = results.failed.length;
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 addFormats(ajv);
 const validate = ajv.compile(JSON.parse(await fs.readFile(path.join(DIRS.schema, "app.schema.json"), "utf8")));
@@ -75,4 +76,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     ...results.failed.map((p) => `- Falha em ${markdownText(p.repo)}: ${markdownText(p.reason)}`), ""];
   await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join("\n"));
 }
-if (results.failed.length) process.exitCode = 1;
+// As falhas de preparação só contam numa escolha manual (ver prepare-proposals.mjs);
+// uma falha a publicar conta sempre.
+const tolerated = process.env.AUTOMATIC === "true" ? preparationFailures : 0;
+if (results.failed.length > tolerated) process.exitCode = 1;
