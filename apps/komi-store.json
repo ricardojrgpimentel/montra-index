@@ -1,0 +1,61 @@
+{
+  "id": "komi-store",
+  "name": "Komi Store",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store."
+  },
+  "packageName": "zed.rainxch.githubstore",
+  "license": "Apache-2.0",
+  "sourceCode": "https://github.com/komi-store/komi-store",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "icon": {
+    "repo": "komi-store/komi-store",
+    "path": "fastlane/metadata/android/en-US/images/icon.png"
+  },
+  "screenshots": [
+    {
+      "repo": "komi-store/komi-store",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/details_installing.png"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/details.png"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/home.png"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/search.png"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/settings.png"
+    }
+  ],
+  "release": {
+    "provider": "github",
+    "repo": "komi-store/komi-store",
+    "excludePattern": "*debug*",
+    "assetPattern": "Komi-Store-*.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-26",
+  "requires": {
+    "minSdk": 26
+  },
+  "verification": {
+    "signingCertSha256": "b7:f2:8e:19:8e:48:c1:93:b0:38:c6:5d:92:dd:f7:bc:07:7b:0d:b5:9e:bc:9b:25:0a:6d:ac:48:c1:18:03:ca",
+    "pinnedAt": "2026-12-26",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de komi-store/komi-store. Licença de referência: https://github.com/komi-store/komi-store/blob/v1.9.4/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
