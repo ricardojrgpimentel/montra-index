@@ -1,0 +1,35 @@
+{
+  "id": "orion-store",
+  "name": "Orion Store",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love."
+  },
+  "packageName": "com.orion.store",
+  "license": "GPL-3.0-only",
+  "sourceCode": "https://github.com/RookieEnough/Orion-Store",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "release": {
+    "provider": "github",
+    "repo": "RookieEnough/Orion-Store",
+    "excludePattern": "*debug*",
+    "assetPattern": "app-release.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-26",
+  "requires": {
+    "minSdk": 24
+  },
+  "verification": {
+    "signingCertSha256": "8b:33:66:2c:97:35:23:c9:97:70:3a:cb:e4:03:aa:a3:5b:b3:8e:57:8b:70:b1:38:ea:c5:d8:b3:f3:25:c0:d5",
+    "pinnedAt": "2026-12-26",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de RookieEnough/Orion-Store. Licença de referência: https://github.com/RookieEnough/Orion-Store/blob/3.5.8/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
