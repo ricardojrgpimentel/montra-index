@@ -1,0 +1,35 @@
+{
+  "id": "installerx-revived",
+  "name": "InstallerX Revived",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "More Expressive InstallerX !"
+  },
+  "packageName": "com.rosan.installer.x.revived",
+  "license": "GPL-3.0-only",
+  "sourceCode": "https://github.com/wxxsfxyzm/InstallerX-Revived",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "release": {
+    "provider": "github",
+    "repo": "wxxsfxyzm/InstallerX-Revived",
+    "excludePattern": "*debug*",
+    "assetPattern": "InstallerX-Revived-online-*.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-26",
+  "requires": {
+    "minSdk": 26
+  },
+  "verification": {
+    "signingCertSha256": "48:26:0d:f7:84:f9:b4:90:1a:17:a8:a7:4a:a6:76:dc:de:3b:a7:a2:6b:bb:59:f9:83:24:20:cc:8a:6b:3e:8e",
+    "pinnedAt": "2026-12-26",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de wxxsfxyzm/InstallerX-Revived. Licença de referência: https://github.com/wxxsfxyzm/InstallerX-Revived/blob/26.09/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
