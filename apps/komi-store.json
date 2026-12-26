@@ -1,0 +1,86 @@
+{
+  "id": "komi-store",
+  "name": "Komi Store",
+  "summary": "App store for releases published on GitHub, Codeberg and Forgejo",
+  "description": {
+    "en": "Discover, install and update apps straight from their releases on GitHub, Codeberg, Forgejo and Gitea. Browse feeds and topics, search, track installed apps and import or export Obtainium lists. Formerly GitHub Store. It does not review what it finds: the safety of each download depends on its developer.",
+    "pt": "Descobre, instala e atualiza apps diretamente das suas releases no GitHub, Codeberg, Forgejo e Gitea. Navega por listas e temas, pesquisa, acompanha as apps instaladas e importa ou exporta listas do Obtainium. Chamava-se GitHub Store. Não revê o que encontra: a segurança de cada download depende de quem o publica."
+  },
+  "packageName": "zed.rainxch.githubstore",
+  "license": "Apache-2.0",
+  "sourceCode": "https://github.com/komi-store/komi-store",
+  "categories": [
+    "store"
+  ],
+  "tags": [
+    "github",
+    "codeberg",
+    "forgejo",
+    "updates",
+    "installer"
+  ],
+  "icon": {
+    "repo": "komi-store/komi-store",
+    "path": "fastlane/metadata/android/en-US/images/icon.png"
+  },
+  "screenshots": [
+    {
+      "repo": "komi-store/komi-store",
+      "path": "media-resources/screenshots/mobile/01.jpg"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "media-resources/screenshots/mobile/02.jpg"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "media-resources/screenshots/mobile/04.jpg"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "media-resources/screenshots/mobile/05.jpg"
+    },
+    {
+      "repo": "komi-store/komi-store",
+      "path": "media-resources/screenshots/mobile/06.jpg"
+    }
+  ],
+  "release": {
+    "provider": "github",
+    "repo": "komi-store/komi-store",
+    "excludePattern": "*debug*",
+    "assetPattern": "Komi-Store-*.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-26",
+  "requires": {
+    "minSdk": 26
+  },
+  "verification": {
+    "signingCertSha256": "b7:f2:8e:19:8e:48:c1:93:b0:38:c6:5d:92:dd:f7:bc:07:7b:0d:b5:9e:bc:9b:25:0a:6d:ac:48:c1:18:03:ca",
+    "pinnedAt": "2026-12-26",
+    "notes": "Primeiro pin: certificado do APK oficial da release 1.9.4, igual ao que o projeto publica no README."
+  },
+  "notes": "Entrada revista após a descoberta de 2026-12-26. Licença Apache-2.0 confirmada no repositório. As capturas oficiais ainda mostram o nome antigo, GitHub Store.",
+  "summaryTranslations": {
+    "pt": "Loja de apps para releases publicadas no GitHub, Codeberg e Forgejo"
+  },
+  "links": {
+    "website": "https://www.komistore.app"
+  },
+  "accessRequirements": {
+    "mode": "optional",
+    "methods": [
+      "shizuku",
+      "dhizuku",
+      "root"
+    ],
+    "note": {
+      "en": "Works with the standard Android installer. Shizuku, Dhizuku or root are only needed for silent installs.",
+      "pt": "Funciona com o instalador normal do Android. O Shizuku, o Dhizuku ou o root só são precisos para instalar sem confirmação."
+    },
+    "guideUrl": "https://github.com/komi-store/komi-store#readme"
+  }
+}
