@@ -1,18 +1,26 @@
 {
   "id": "essentials",
   "name": "Essentials",
-  "summary": "English summary pending review",
+  "summary": "Toolbox of tweaks and utilities for Pixel and other Android devices",
   "description": {
-    "en": "English description pending review",
-    "und": "Essential tools and mods for Android nerds"
+    "en": "A collection of optional tools: button remapping, app lock, app freezing, notification lighting, status bar and always-on display tweaks, widgets and Quick Settings tiles. Depending on the features you enable, it asks for sensitive access such as accessibility, notifications, calls, contacts or location. Android may warn about or block its installation for this reason.",
+    "pt": "Um conjunto de ferramentas opcionais: remapear botões, bloquear e congelar apps, iluminação de notificações, ajustes à barra de estado e ao ecrã sempre ligado, widgets e botões de Definições rápidas. Conforme as funções que ativares, pede acessos sensíveis, como acessibilidade, notificações, chamadas, contactos ou localização. Por isso, o Android pode avisar ou bloquear a instalação."
   },
   "packageName": "com.sameerasw.essentials",
   "license": "MIT",
   "sourceCode": "https://github.com/sameerasw/essentials",
   "categories": [
-    "utilities"
+    "system",
+    "tools"
   ],
-  "tags": [],
+  "tags": [
+    "pixel",
+    "customization",
+    "button-remap",
+    "widgets",
+    "shizuku",
+    "root"
+  ],
   "icon": {
     "repo": "sameerasw/essentials",
     "path": "fastlane/metadata/android/en-US/images/icon.png"
@@ -55,7 +63,25 @@
   "verification": {
     "signingCertSha256": "85:aa:83:a9:86:20:6e:5b:a8:2d:2f:76:5c:27:cb:1d:14:eb:75:4b:21:50:47:6f:a4:28:2a:a1:5a:0a:1c:ea",
     "pinnedAt": "2026-12-26",
-    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+    "notes": "Primeiro pin: certificado lido por apksigner nas releases oficiais 23.1 e 23.2, igual nas duas."
   },
-  "notes": "Proposta automática a partir de sameerasw/essentials. Licença de referência: https://github.com/sameerasw/essentials/blob/v23.2/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+  "notes": "Entrada revista após a descoberta de 2026-12-26. MIT confirmada no ficheiro LICENSE. As permissões sensíveis correspondem a funções opcionais documentadas na wiki do projeto.",
+  "summaryTranslations": {
+    "pt": "Conjunto de ajustes e utilitários para Pixel e outros dispositivos Android"
+  },
+  "links": {
+    "docs": "https://github.com/sameerasw/essentials/wiki"
+  },
+  "accessRequirements": {
+    "mode": "optional",
+    "methods": [
+      "shizuku",
+      "root"
+    ],
+    "note": {
+      "en": "Many features work without special access. Shizuku or root is needed for advanced ones, such as app freezing and some button remapping.",
+      "pt": "Muitas funções dispensam acesso especial. O Shizuku ou o root são precisos para as avançadas, como congelar apps e parte do remapeamento de botões."
+    },
+    "guideUrl": "https://github.com/sameerasw/essentials/wiki/Shell-Providers"
+  }
 }
