@@ -1,0 +1,57 @@
+{
+  "id": "copymanga",
+  "name": "拷贝Lite",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "拷贝漫画的第三方APP，仅提供基础功能，更多丰富功能请移步官方版本"
+  },
+  "packageName": "top.fumiama.copymangaweb",
+  "license": "GPL-3.0-only",
+  "sourceCode": "https://github.com/fumiama/copymanga",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "screenshots": [
+    {
+      "repo": "fumiama/copymanga",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
+    },
+    {
+      "repo": "fumiama/copymanga",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"
+    },
+    {
+      "repo": "fumiama/copymanga",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    },
+    {
+      "repo": "fumiama/copymanga",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+    },
+    {
+      "repo": "fumiama/copymanga",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
+    }
+  ],
+  "release": {
+    "provider": "github",
+    "repo": "fumiama/copymanga",
+    "excludePattern": "*debug*",
+    "assetPattern": "CopyMangaWeb_*.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-26",
+  "requires": {
+    "minSdk": 23
+  },
+  "verification": {
+    "signingCertSha256": "60:1e:e0:e0:de:0c:09:77:dd:72:23:fd:75:2f:d0:9e:00:7b:5b:ae:f1:f6:2c:9b:e5:4e:dc:9b:c3:cc:ad:a7",
+    "pinnedAt": "2026-12-26",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de fumiama/copymanga. Licença de referência: https://github.com/fumiama/copymanga/blob/web1.6.0/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
