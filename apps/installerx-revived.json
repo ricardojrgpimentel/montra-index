@@ -1,18 +1,25 @@
 {
   "id": "installerx-revived",
   "name": "InstallerX Revived",
-  "summary": "English summary pending review",
+  "summary": "Package installer with split APK support and installation profiles",
   "description": {
-    "en": "English description pending review",
-    "und": "More Expressive InstallerX !"
+    "en": "A replacement for the stock package installer and community continuation of InstallerX. Installs APK, APKS, APKM, XAPK and APKs inside ZIP files, individually or in batches, with configurable profiles, permission preview and signature checks. Android 14 or later is fully supported; some features are limited on earlier versions.",
+    "pt": "Alternativa ao instalador de pacotes do sistema e continuação comunitária do InstallerX. Instala APK, APKS, APKM, XAPK e APKs dentro de ZIP, um a um ou em lote, com perfis configuráveis, pré-visualização de permissões e verificação de assinaturas. O suporte é completo a partir do Android 14; em versões anteriores há funções limitadas."
   },
   "packageName": "com.rosan.installer.x.revived",
   "license": "GPL-3.0-only",
   "sourceCode": "https://github.com/wxxsfxyzm/InstallerX-Revived",
   "categories": [
-    "utilities"
+    "system",
+    "tools"
   ],
-  "tags": [],
+  "tags": [
+    "installer",
+    "apk",
+    "split-apk",
+    "shizuku",
+    "root"
+  ],
   "release": {
     "provider": "github",
     "repo": "wxxsfxyzm/InstallerX-Revived",
@@ -29,7 +36,26 @@
   "verification": {
     "signingCertSha256": "48:26:0d:f7:84:f9:b4:90:1a:17:a8:a7:4a:a6:76:dc:de:3b:a7:a2:6b:bb:59:f9:83:24:20:cc:8a:6b:3e:8e",
     "pinnedAt": "2026-12-26",
-    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+    "notes": "Primeiro pin: certificado lido por apksigner nos APKs oficiais 26.05.01 e 26.09, igual nos dois."
   },
-  "notes": "Proposta automática a partir de wxxsfxyzm/InstallerX-Revived. Licença de referência: https://github.com/wxxsfxyzm/InstallerX-Revived/blob/26.09/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+  "notes": "Entrada revista após a descoberta de 2026-12-26. GPL-3.0-only confirmada pelos cabeçalhos SPDX do código. O APK chama-se online por compatibilidade, mas é a única variante desde a 26.09. Sem ícone: o projeto só o publica em SVG/XML.",
+  "summaryTranslations": {
+    "pt": "Instalador de pacotes com suporte para APKs divididos e perfis de instalação"
+  },
+  "links": {
+    "website": "https://wxxsfxyzm.github.io/InstallerX-Revived-Website/"
+  },
+  "accessRequirements": {
+    "mode": "optional",
+    "methods": [
+      "shizuku",
+      "root",
+      "dhizuku"
+    ],
+    "note": {
+      "en": "Can be used without special access, within the limits Android sets. Silent installs and advanced options need Shizuku or root; Dhizuku covers only part of them.",
+      "pt": "Pode ser usado sem acesso especial, dentro dos limites do Android. A instalação silenciosa e as opções avançadas precisam do Shizuku ou de root; o Dhizuku só cobre uma parte."
+    },
+    "guideUrl": "https://wxxsfxyzm.github.io/InstallerX-Revived-Website/"
+  }
 }
