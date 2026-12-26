@@ -1,0 +1,61 @@
+{
+  "id": "essentials",
+  "name": "Essentials",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "Essential tools and mods for Android nerds"
+  },
+  "packageName": "com.sameerasw.essentials",
+  "license": "MIT",
+  "sourceCode": "https://github.com/sameerasw/essentials",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "icon": {
+    "repo": "sameerasw/essentials",
+    "path": "fastlane/metadata/android/en-US/images/icon.png"
+  },
+  "screenshots": [
+    {
+      "repo": "sameerasw/essentials",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg"
+    },
+    {
+      "repo": "sameerasw/essentials",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpeg"
+    },
+    {
+      "repo": "sameerasw/essentials",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpeg"
+    },
+    {
+      "repo": "sameerasw/essentials",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpeg"
+    },
+    {
+      "repo": "sameerasw/essentials",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpeg"
+    }
+  ],
+  "release": {
+    "provider": "github",
+    "repo": "sameerasw/essentials",
+    "excludePattern": "*debug*",
+    "assetPattern": "app-release.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-26",
+  "requires": {
+    "minSdk": 26
+  },
+  "verification": {
+    "signingCertSha256": "85:aa:83:a9:86:20:6e:5b:a8:2d:2f:76:5c:27:cb:1d:14:eb:75:4b:21:50:47:6f:a4:28:2a:a1:5a:0a:1c:ea",
+    "pinnedAt": "2026-12-26",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de sameerasw/essentials. Licença de referência: https://github.com/sameerasw/essentials/blob/v23.2/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
