@@ -1,0 +1,61 @@
+{
+  "id": "vivi-music",
+  "name": "VIVI",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "Vivi-Music is an expressive Material 3–based YouTube Music client for Android."
+  },
+  "packageName": "com.vivi.vivimusic",
+  "license": "GPL-3.0-only",
+  "sourceCode": "https://github.com/vivizzz007/vivi-music",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "icon": {
+    "repo": "vivizzz007/vivi-music",
+    "path": "fastlane/metadata/android/en-US/images/icon.png"
+  },
+  "screenshots": [
+    {
+      "repo": "vivizzz007/vivi-music",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
+    },
+    {
+      "repo": "vivizzz007/vivi-music",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"
+    },
+    {
+      "repo": "vivizzz007/vivi-music",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    },
+    {
+      "repo": "vivizzz007/vivi-music",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+    },
+    {
+      "repo": "vivizzz007/vivi-music",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
+    }
+  ],
+  "release": {
+    "provider": "github",
+    "repo": "vivizzz007/vivi-music",
+    "excludePattern": "*debug*",
+    "assetPattern": "izzydroid-universal-foss-release.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-26",
+  "requires": {
+    "minSdk": 26
+  },
+  "verification": {
+    "signingCertSha256": "e0:58:1b:ab:0b:93:0b:17:93:96:e1:30:08:aa:08:50:9c:dc:d1:ee:38:f7:ae:54:10:2f:c3:cf:93:25:6a:9d",
+    "pinnedAt": "2026-12-26",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de vivizzz007/vivi-music. Licença de referência: https://github.com/vivizzz007/vivi-music/blob/v7.0.5/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
