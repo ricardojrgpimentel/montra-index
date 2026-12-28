@@ -30,6 +30,7 @@ import { githubApi, githubToken } from "./lib/github.mjs";
 import { findApkTools, inspectApk } from "./lib/apk.mjs";
 import { lookupPlay, nameSimilarity } from "./lib/play.mjs";
 import { slugify, suggestPattern } from "./lib/assets.mjs";
+import { proposedBranches, wasProposed } from "./lib/auto-propose.mjs";
 import { boundedInteger, discoveryReport, discoverySummary, inspectionResult, recentlyMaintained } from "./lib/discovery.mjs";
 
 const args = process.argv.slice(2);
@@ -93,7 +94,7 @@ async function searchRepositories(query) {
 }
 
 /* ---------------------------------------------------------------- evaluate */
-async function evaluate(repo, { knownRepos, knownPackages, knownIds }) {
+async function evaluate(repo, { knownRepos, branches }) {
   const row = {
     repo: repo.full_name,
     stars: repo.stargazers_count,
@@ -117,6 +118,12 @@ async function evaluate(repo, { knownRepos, knownPackages, knownIds }) {
 
   if (knownRepos.has(repo.full_name)) {
     row.verdict = "já indexada";
+    return row;
+  }
+  // Uma proposta fechada é uma decisão do mantenedor, e uma aberta já está à espera
+  // dele. Nos dois casos, inspecioná-la outra vez só tirava o lugar a uma app nova.
+  if (wasProposed(repo.full_name, branches)) {
+    row.verdict = "já proposta";
     return row;
   }
   if (repo.archived) {
@@ -344,9 +351,10 @@ async function main() {
   log.step(`${candidates.length} repositórios únicos a avaliar (limite ${LIMIT})`);
 
   /* 2. evaluate ---------------------------------------------------------- */
+  const branches = await proposedBranches(githubApi, process.env.GITHUB_REPOSITORY);
   const evaluated = (
     await mapPool(candidates.slice(0, LIMIT), 4, (repo) =>
-      evaluate(repo, { knownRepos, knownPackages, knownIds }).catch((error) => ({
+      evaluate(repo, { knownRepos, branches }).catch((error) => ({
         repo: repo.full_name,
         verdict: "erro",
         reasons: [String(error.message).slice(0, 120)],

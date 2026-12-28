@@ -80,9 +80,10 @@ O APK é a fonte de verdade. Nada aqui confia nos metadados do GitHub.
   incluindo Shizuku/root, e inspeciona até 20 APKs de 120 repositórios avaliados.
   Mostra um resumo na execução e guarda JSON, resumo e log num artefacto durante
   90 dias. Usa apenas o `GITHUB_TOKEN` automático; não precisa da chave de assinatura.
-  As candidatas não entram no catálogo até serem revistas.
-- `propose-apps.yml` — manual: escolhe até cinco repositórios no formulário e recebe
-  um PR em rascunho por app. Verifica APKs de todas as ABIs selecionadas, propõe o
+  No fim abre até três PRs em rascunho para as candidatas sem pontos por decidir.
+  Nenhuma entra no catálogo até a reveres e fazeres merge.
+- `propose-apps.yml` — chamado pela descoberta, ou manual: escolhe até cinco repositórios
+  no formulário e recebe um PR em rascunho por app. Verifica APKs de todas as ABIs selecionadas, propõe o
   primeiro pin e procura imagens de fastlane. Não assina nem publica o catálogo.
 - `verify-published.yml` — domingo às 03:41 UTC e manual: volta a descarregar tudo o que foi publicado e
   compara hashes e certificados. É a deteção de um asset substituído à posteriori.
@@ -120,9 +121,25 @@ node tools/discover.mjs --inspect --limit 120 --inspect-limit 20 \
   --output .cache/discovery/report.json --summary .cache/discovery/summary.md
 ```
 
+### Propostas automáticas
+
+Depois de cada descoberta agendada, `tools/select-proposals.mjs` escolhe até três
+candidatas e abre um PR em rascunho para cada uma. Só passam as que têm o APK
+inspecionado, estão fora da Play Store e não deixam nada por escolher (variantes
+ambíguas, builds de debug, prereleases). As outras ficam no relatório.
+
+- **Fechar um PR é dizer que não**: essa app não volta a ser proposta nem inspecionada.
+- Com seis propostas abertas, não se abrem mais até decidires alguma.
+- As candidatas rodam entre execuções, para uma que falhe sempre a preparação não
+  tapar as outras.
+- O merge é sempre teu. O índice é assinado, e passar uma inspeção automática não é o
+  mesmo que alguém responder pela app.
+
+Em **Run workflow**, desliga *Abrir PRs em rascunho* para ficares só com o relatório.
+
 ### Preparar e aprovar candidatas no GitHub
 
-1. Em **Actions → propose-apps → Run workflow**, mantém a branch `main` e indica
+1. Os PRs automáticos começam no passo 3. Para escolheres tu as apps, em **Actions → propose-apps → Run workflow**, mantém a branch `main` e indica
    os repositórios escolhidos, por exemplo `z-huang/InnerTune,plainhub/plain-app`.
 2. A execução cria um PR em rascunho por app e mostra as ligações no seu resumo.
    Cada PR inclui versões, hashes, certificado e referências ao projeto e licença.
