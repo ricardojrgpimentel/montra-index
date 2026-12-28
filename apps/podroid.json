@@ -1,0 +1,35 @@
+{
+  "id": "podroid",
+  "name": "Podroid",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "A rootless Android app that boots Alpine Linux: run containers (Podman/Docker/LXC) and GUI desktop apps."
+  },
+  "packageName": "com.excp.podroid",
+  "license": "GPL-2.0-only",
+  "sourceCode": "https://github.com/ExTV/Podroid",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "release": {
+    "provider": "github",
+    "repo": "ExTV/Podroid",
+    "excludePattern": "*debug*",
+    "assetPattern": "Podroid-*-release.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-28",
+  "requires": {
+    "minSdk": 26
+  },
+  "verification": {
+    "signingCertSha256": "6c:e2:50:ce:67:0f:55:48:e4:36:b7:56:60:f3:c0:a0:2d:aa:57:4e:1d:69:f6:d9:f3:8c:6a:2d:da:f0:fe:df",
+    "pinnedAt": "2026-12-28",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de ExTV/Podroid. Licença de referência: https://github.com/ExTV/Podroid/blob/v1.3.0/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
