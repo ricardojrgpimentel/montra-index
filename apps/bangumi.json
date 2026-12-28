@@ -1,0 +1,37 @@
+{
+  "id": "bangumi",
+  "name": "Bangumi",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": ":electron: An unofficial https://bgm.tv ui first app client for Android and iOS, built with React Native. 一个无广告、以爱好为驱动、不以盈利为目的、专门做 ACG 的类似豆瓣的追番记录，bgm.tv 第三方客户端。为移动端重新设计，内置大量加强的网页端难以实现的功能，且提供了相当的自定义选项。 目前已适配 iOS / Android。"
+  },
+  "packageName": "com.czy0729.bangumi",
+  "license": "MIT",
+  "sourceCode": "https://github.com/czy0729/Bangumi",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "release": {
+    "provider": "github",
+    "repo": "czy0729/Bangumi",
+    "excludePattern": "*debug*",
+    "abiAssets": {
+      "arm64-v8a": "bangumi_v8.42.4_arm64-v8a.apk"
+    }
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-28",
+  "requires": {
+    "minSdk": 21
+  },
+  "verification": {
+    "signingCertSha256": "8c:3b:28:48:b3:ef:27:4e:a4:66:5a:2a:ad:05:50:4d:58:08:27:39:37:90:ec:c0:97:76:94:13:a3:95:bf:80",
+    "pinnedAt": "2026-12-28",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de czy0729/Bangumi. Licença de referência: https://github.com/czy0729/Bangumi/blob/8.42.4/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
