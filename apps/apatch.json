@@ -1,0 +1,39 @@
+{
+  "id": "apatch",
+  "name": "APatch",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "The patching of Android kernel and Android system"
+  },
+  "packageName": "me.bmax.apatch",
+  "license": "GPL-3.0-only",
+  "sourceCode": "https://github.com/bmax121/APatch",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "icon": {
+    "repo": "bmax121/APatch",
+    "path": "fastlane/metadata/android/en-US/images/icon.png"
+  },
+  "release": {
+    "provider": "github",
+    "repo": "bmax121/APatch",
+    "excludePattern": "*debug*",
+    "assetPattern": "APatch_11307_*_HEAD-release-signed.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-28",
+  "requires": {
+    "minSdk": 26
+  },
+  "verification": {
+    "signingCertSha256": "d7:1d:ad:c0:ca:07:bd:f5:94:38:3b:fb:2a:44:51:34:a0:73:39:f1:2a:27:04:4a:1b:32:69:81:ac:f5:f3:19",
+    "pinnedAt": "2026-12-28",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de bmax121/APatch. Licença de referência: https://github.com/bmax121/APatch/blob/11307/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
