@@ -1,0 +1,39 @@
+{
+  "id": "kernelsu",
+  "name": "KernelSU",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "A Kernel based root solution for Android"
+  },
+  "packageName": "me.weishu.kernelsu",
+  "license": "GPL-3.0-only",
+  "sourceCode": "https://github.com/tiann/KernelSU",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "icon": {
+    "repo": "tiann/KernelSU",
+    "path": "fastlane/metadata/android/en-US/images/icon.png"
+  },
+  "release": {
+    "provider": "github",
+    "repo": "tiann/KernelSU",
+    "excludePattern": "*debug*",
+    "assetPattern": "KernelSU_*_32767-release.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-30",
+  "requires": {
+    "minSdk": 31
+  },
+  "verification": {
+    "signingCertSha256": "c3:71:06:1b:19:d8:c7:d7:d6:13:3c:6a:9b:af:e1:98:fa:94:4e:50:c1:b3:1c:9d:8d:aa:8d:7f:1f:c2:d2:d6",
+    "pinnedAt": "2026-12-30",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de tiann/KernelSU. Licença de referência: https://github.com/tiann/KernelSU/blob/v3.3.2/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
