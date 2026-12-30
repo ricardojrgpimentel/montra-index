@@ -1,0 +1,61 @@
+{
+  "id": "apkupdater",
+  "name": "APKUpdater",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps."
+  },
+  "packageName": "com.apkupdater.ci",
+  "license": "GPL-3.0-only",
+  "sourceCode": "https://github.com/rumboalla/apkupdater",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "icon": {
+    "repo": "rumboalla/apkupdater",
+    "path": "fastlane/metadata/android/en-US/images/icon.png"
+  },
+  "screenshots": [
+    {
+      "repo": "rumboalla/apkupdater",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/01.png"
+    },
+    {
+      "repo": "rumboalla/apkupdater",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/02.png"
+    },
+    {
+      "repo": "rumboalla/apkupdater",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/03.png"
+    },
+    {
+      "repo": "rumboalla/apkupdater",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/04.png"
+    },
+    {
+      "repo": "rumboalla/apkupdater",
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/05.png"
+    }
+  ],
+  "release": {
+    "provider": "github",
+    "repo": "rumboalla/apkupdater",
+    "excludePattern": "*debug*",
+    "assetPattern": "com.apkupdater.ci-release.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-30",
+  "requires": {
+    "minSdk": 23
+  },
+  "verification": {
+    "signingCertSha256": "72:94:a1:5b:12:ef:b0:ff:e7:d6:f2:9f:9a:03:23:29:a6:81:a0:5a:57:30:30:9c:c6:f9:bf:38:77:64:b5:59",
+    "pinnedAt": "2026-12-30",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de rumboalla/apkupdater. Licença de referência: https://github.com/rumboalla/apkupdater/blob/0.0.604-ci/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
