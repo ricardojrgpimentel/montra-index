@@ -1,0 +1,35 @@
+{
+  "id": "dsha",
+  "name": "DSHA",
+  "summary": "English summary pending review",
+  "description": {
+    "en": "English description pending review",
+    "und": "免 ROOT 免 Termux，在手机上跑 DeepSeek Harness。完整 Ubuntu 环境 + proroot 零 ptrace 开销 · AI 输出实时上屏 · ADB 直连 · 数据不丢"
+  },
+  "packageName": "dsh.android.client",
+  "license": "MIT",
+  "sourceCode": "https://github.com/DSH-APP/DSHA",
+  "categories": [
+    "utilities"
+  ],
+  "tags": [],
+  "release": {
+    "provider": "github",
+    "repo": "DSH-APP/DSHA",
+    "excludePattern": "*debug*",
+    "assetPattern": "dsha-*.apk"
+  },
+  "playStore": {
+    "present": false
+  },
+  "addedAt": "2026-12-30",
+  "requires": {
+    "minSdk": 30
+  },
+  "verification": {
+    "signingCertSha256": "e7:e3:a3:1a:75:94:6f:26:69:19:4c:97:2b:3d:d0:c9:ae:a3:fc:7c:50:a8:b8:85:d2:de:e7:10:b2:2a:53:f5",
+    "pinnedAt": "2026-12-30",
+    "notes": "Primeiro pin observado no APK oficial; requer confirmação na revisão desta proposta."
+  },
+  "notes": "Proposta automática a partir de DSH-APP/DSHA. Licença de referência: https://github.com/DSH-APP/DSHA/blob/v0.2.2/LICENSE. A revisão do mantenedor deve confirmar categorias, textos, imagens, requisitos de acesso e pin antes do merge."
+}
